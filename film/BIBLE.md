@@ -35,12 +35,12 @@ ACT I (3-20)
 2. Lindqvist's rules at dinner: no phones, no press, one interpreter per side, Lena serves both sides for the joint sessions.
 3. First session: the treaty. Article 1, the eleventh word: "withdrawal" (US) vs "return" (USSR) of naval forces.
 4. Hale charms, eats, threatens through a story about his grandson's goldfish.
-5. Night: Aino delivers Lena a tablet. Proof-of-life video of Tom. Message: "Tomorrow, when Volkov says 'vozvrashchenie' (return), say 'retreat'." (Inciting incident.)
+5. Night: Aino delivers Lena an envelope: Polaroid photos of Tom holding today's Pravda, and a typed note. Message: "Tomorrow, when Volkov says 'vozvrashchenie' (return), say 'retreat'." (Inciting incident.)
 ACT IIa (20-35)
 6. Lena's first lie at the table. Hale explodes, talks nearly collapse.
 7. Reid searches rooms. Lebedev and Lena smoke on the frozen balcony: two interpreters, the only people who hear everything.
 8. Volkov alone with chess; he asks Lebedev what Lena "really" said.
-MIDPOINT (33-35): Lena discovers the tablet's metadata: the message came from her OWN side's network. Someone in Kethen wants the talks to fail.
+MIDPOINT (33-35): Lena discovers a detail in the envelope (US embassy cipher marks): the message came from her OWN side. Someone in Washington wants the talks to fail.
 ACT IIb (35-50)
 9. Long dinner scene (the centerpiece): Hale, Volkov, Lindqvist, Reid; small talk about food, football, fathers; every line a threat.
 10. Reid confronts Lena with evidence; Lena turns it: who in Washington benefits from escalation? Hale?
