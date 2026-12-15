@@ -29,7 +29,9 @@ At secret ceasefire talks in a frozen, empty grand hotel, the only interpreter w
 - D: Lindqvist's quiet design and his grief.
 
 ## Structure (minutes approx.)
-COLD OPEN (0-3) Day 3, night. Reid holds Lena in the frozen kitchen: "Say it again. Exactly what he said." Lena, shaking: "He said... yes." Black. "THREE DAYS EARLIER."
+COLD OPEN (0-3) [hook rules: odd action before context, a deadly rule stated in the first 30 s, comic/terror contrast, direct close-ups]
+Day 3, the negotiation table, perfect silence. Volkov smiles warmly and says in Russian (subtitle, TRUE meaning): "Tell him if he lies to me one more time, his pilot will not see the morning." Lena, smiling, translates to Hale: "He says the soup is excellent." Hale, delighted, eats: "Tell him it's the dill." Volkov's eyes go to Lena: he understood English all along. Under the table her hand crushes a Polaroid of her brother. Reid, across the room, writes one word on her notepad. Black. Title: THE ELEVENTH WORD. "THREE DAYS EARLIER."
+(The kitchen interrogation "Say it again. Exactly what he said." moves to the start of Act III.)
 ACT I (3-20)
 1. Icebreaker boat cuts through the frozen lake; two delegations arrive, never looking at each other.
 2. Lindqvist's rules at dinner: no phones, no press, one interpreter per side, Lena serves both sides for the joint sessions.
