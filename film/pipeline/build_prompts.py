@@ -50,5 +50,8 @@ for r in rows:
        + (" Characters: "+"; ".join(LOCK[n] for n in refs)+"." if refs else "")
        + f" Action: {c}{lang} Lighting: {r['light']}. {LOOK}")
     jobs.append({'id':r['id'],'prompt':p,'refs':refs})
+OVR={'CO-15':"Generate a 10-second 16:9 landscape video: Extreme close-up, 100mm macro, top-down, locked camera. A woman's hand in a camel trench coat sleeve writes one short word with a ballpoint pen on a small paper notepad resting on an oak table; the handwriting is soft and unreadable. Cold grey window light. No dialogue. Shot on 35mm film, fine film grain, muted steel-blue palette, December 1983, photorealistic, cinematic. No subtitles, no logos."}
+for j in jobs:
+    if j['id'] in OVR: j['prompt']=OVR[j['id']]; j['refs']=[]
 json.dump(jobs,open(D+'/jobs.json','w'),ensure_ascii=False)
 print(len(jobs))
