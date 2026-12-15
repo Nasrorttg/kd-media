@@ -6,7 +6,7 @@ v1, 2026-12-15. Russian lines are spoken in Russian; [SUB] = burned English subt
 
 ## COLD OPEN
 
-### 0.1 INT. HOTEL VALDRIS, WINTER SALON. DAY 3. DAY.
+### 0.1 INT. HOTEL VALDRIS, WINTER SALON. DAY 4. DAY.
 
 A long oak table under a frozen chandelier. Storm light through tall frosted windows. Absolute silence, except one sound: a spoon against porcelain.
 

@@ -8,7 +8,7 @@ Spoken line in a shot = lip-synced in that clip (max ~20 words / 10 s). RU = Rus
 ## Character look locks (copy verbatim when the character is in frame)
 - LENA: 34-year-old woman, dark brown hair in a low tight bun, pale skin, grey wool turtleneck under a charcoal 1980s skirt suit, small gold stud earrings, no makeup but faint lipstick.
 - HALE: 63-year-old heavy-set American man, ruddy face, thin white hair combed back, navy three-piece suit, loosened red tie, reading glasses on a cord.
-- VOLKOV: 58-year-old lean Russian man, silver crew cut, deep-set grey eyes, black double-breasted suit, small enamel lapel pin, very still posture.
+- VOLKOV: 58-year-old lean Russian man, silver crew cut, thin grey moustache, deep-set grey eyes, black double-breasted suit, small enamel lapel pin, very still posture.
 - LEBEDEV: 47-year-old Russian man, tired kind eyes, five o'clock shadow, brown corduroy jacket, wide 70s tie, cigarette always in hand.
 - REID: 45-year-old American woman, short ash-blond hair, sharp face, camel trench coat over black turtleneck, small notepad.
 - LINDQVIST: 71-year-old Finnish man, tall, thin, white beard trimmed short, long grey wool coat, round steel glasses.
@@ -24,7 +24,7 @@ Legend: ECU extreme close-up, CU close-up, MCU medium close-up, MS medium, WS wi
 
 ---
 
-## COLD OPEN — WINTER SALON, DAY 3 (storm light, cold blue windows vs warm chandelier)
+## COLD OPEN — WINTER SALON, DAY 4 (storm light, cold blue windows vs warm chandelier)
 | # | Shot / Lens | Angle / Move | Light | Content |
 |---|---|---|---|---|
 | CO-01 | ECU 100mm macro | top-down, locked | warm key from chandelier | Silver spoon lifts soup from porcelain bowl, dill floating. Only sound: spoon on china. |
@@ -169,3 +169,9 @@ Legend: ECU extreme close-up, CU close-up, MCU medium close-up, MS medium, WS wi
 Medium close-up, 85mm anamorphic lens, eye level, very slow push-in. A 1910s grand hotel salon with a long oak table and tall frosted windows, storm light outside. A 58-year-old lean Russian man, silver crew cut, deep-set grey eyes, black double-breasted suit, small enamel lapel pin, very still posture, sits at the table and smiles warmly at someone across from him. He says calmly in Russian: "Скажите ему: если он солжёт мне ещё раз, его лётчик не увидит утра." Warm tungsten key light from a chandelier, cold blue rim light from the window on his silver hair. Shot on 35mm film, anamorphic lens, 2.39 widescreen feel, fine film grain, muted steel-blue palette with warm tungsten practicals, December 1983, Cold War drama, photorealistic, no text, no logos.
 ```
 Pass criteria: Russian words audible and correct (whisper `small`, lang=ru), lips in sync, face matches lock, warm smile vs menace.
+
+### Test result (2026-12-15)
+- CO-07 generated on muse-state2 and muse-state3. Whisper (small, ru) on both: "Скажите ему, если он солжет мне еще раз, его летчик не увидит утра." = exact. Russian lip sync works.
+- KEEP: muse-state3 take (push-in, frosted window, speech ends 6.7 s, smile hold). Saved as film/clips/CO-07.mp4.
+- Both takes gave Volkov a thin grey moustache → added to his look lock for consistency.
+- Pipeline: /home/user/runner2.py (copy in tools/runner2.py). `python3 runner2.py gen <state> <prompt.txt> <out.mp4>` survives "Noise connection closed" by reconnecting and polling history; `fetch <state> <id-fragment> <out.mp4>` recovers a finished clip.
