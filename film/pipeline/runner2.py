@@ -21,11 +21,11 @@ async def fetch(state, key, out):
         p = await c.download_video(refs[0], out); print('downloaded', p); return 0
     finally: await safe_close(c)
 
-async def gen(state, prompt, out, timeout=900):
+async def gen(state, prompt, out, timeout=900, images=None):
     c = await connect(state)
     base = {r.identity for r in extract_video_refs(await c.history(limit=80))}
     try:
-        await c.chat_stream(prompt=prompt, images=[], session_id=None)
+        await c.chat_stream(prompt=prompt, images=images or [], session_id=None)
     except Exception as e:
         print('stream err (continuing to poll):', repr(e)[:200])
     t0 = time.time(); first=None
@@ -38,6 +38,9 @@ async def gen(state, prompt, out, timeout=900):
             try: c = await connect(state)
             except Exception as e2: print('reconnect fail', repr(e2)[:120])
             continue
+        txt=json.dumps(h,ensure_ascii=False)[-3000:]
+        if 'giới hạn tạo video' in txt or 'daily video' in txt.lower() or 'reached your daily' in txt.lower():
+            print('DAILY_LIMIT'); await safe_close(c); return 3
         new = [r for r in extract_video_refs(h) if r.identity not in base]
         if new:
             first = first or time.time()
