@@ -3,7 +3,7 @@ import asyncio,json,sys,os,re
 sys.path.insert(0,'/home/user/film'); import runner2
 from muse_ai.media import extract_video_refs
 D='/home/user/film'; jobs=json.load(open(D+'/jobs.json'))
-key={j['id']:re.search(r'Action: (.{0,80})',j['prompt']).group(1) for j in jobs}
+key={j['id']:(re.search(r'Action: (.{0,80})',j['prompt']).group(1) if 'Action: ' in j['prompt'] else j['prompt'][40:120]) for j in jobs}
 async def run(acc,limit):
     c=await runner2.connect(f'/home/user/muse-state{acc}')
     try:

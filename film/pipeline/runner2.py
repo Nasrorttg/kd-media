@@ -39,7 +39,7 @@ async def gen(state, prompt, out, timeout=900, images=None):
             except Exception as e2: print('reconnect fail', repr(e2)[:120])
             continue
         txt=json.dumps(h,ensure_ascii=False)[-3000:]
-        if 'giới hạn tạo video' in txt or 'daily video' in txt.lower() or 'reached your daily' in txt.lower():
+        if 'giới hạn' in txt or 'usage limit' in txt.lower() or 'daily video' in txt.lower() or 'reached your daily' in txt.lower():
             print('DAILY_LIMIT'); await safe_close(c); return 3
         new = [r for r in extract_video_refs(h) if r.identity not in base]
         if new:
