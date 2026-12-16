@@ -1,0 +1,30 @@
+{
+"partA": {"dur": 43.71, "fadein": true,
+ "shots": [{"t":0,"img":"bbc","ay":0.3},{"t":9.4,"img":"exp","ay":0.3,"blur":true},{"t":13.2,"img":"aj","ay":0.15,"z":"out"},{"t":19.2,"img":"fig","ay":0.3},{"t":22.2,"img":"dev","ay":0.3,"z":"out"},{"t":29.5,"img":"ap","ay":0.2},{"t":36.6,"img":"aj","ay":0.35}],
+ "ovs": [
+  {"k":"big","a":0.0,"b":3.7,"q":true,"text":"« C'est bon, maintenant, la polémique est derrière moi »","sub":"Imane Khelif, après son premier combat pro (Eurosport)"},
+  {"k":"lt","a":3.9,"b":9.2,"text":"Imane Khelif gagne son premier combat pro","sub":"Paris, mardi 15 décembre"},
+  {"k":"big","a":9.5,"b":13.0,"text":"LE JOURNAL DU 16 DÉCEMBRE","sub":"Focus 360"},
+  {"k":"lt","a":13.4,"b":19.0,"text":"Maison de la Mutualité, Paris","sub":"Deux ans après l'or olympique de 2024"},
+  {"k":"lt","a":19.4,"b":22.1,"text":"Face à elle : Elsa Hemat","sub":"Boxeuse française"},
+  {"k":"big","a":24.2,"b":29.3,"text":"ARRÊT DE L'ARBITRE","sub":"6e et dernier round, à moins d'une minute de la fin"},
+  {"k":"big","a":29.6,"b":36.4,"q":true,"text":"« Je suis heureuse ce soir. J'ai beaucoup souffert durant ces deux dernières années »","sub":"Imane Khelif (RFI)"},
+  {"k":"lt","a":36.8,"b":43.4,"text":"Le président Tebboune félicite Khelif","sub":"Sources : El Khabar, APS"}
+ ]},
+"partB": {"dur": 32.94,
+ "shots": [{"t":0,"img":"fig","ay":0.3,"z":"out"},{"t":9.7,"img":"exp","ay":0.3},{"t":16.5,"img":"bbc","ay":0.6,"z":"out"},{"t":20.7,"img":"ap","ay":0.2},{"t":27.7,"img":"dev","ay":0.4,"blur":true}],
+ "ovs": [
+  {"k":"stat","a":1.7,"b":9.5,"text":"ELSA HEMAT","rows":["44 ans","22 combats pros","Jamais arrêtée avant"],"sub":"Sources : Eurosport, RMC"},
+  {"k":"lt","a":10.0,"b":16.3,"text":"Arrêt au 6e round","sub":"Hemat furieuse après la décision"},
+  {"k":"lt","a":16.8,"b":20.5,"text":"Entre 1 000 et 2 000 spectateurs","sub":"Les chiffres varient selon les médias"},
+  {"k":"stat","a":21.0,"b":27.5,"text":"KHELIF, AMATEURS","rows":["56 combats","42 victoires"],"sub":"Source : Le Figaro"},
+  {"k":"big","a":27.9,"b":32.8,"text":"L'arbitre a-t-il eu raison d'arrêter le combat ?","sub":"Dites-le en commentaire"}
+ ]},
+"partC": {"dur": 22.64,
+ "shots": [{"t":0,"img":"aj","ay":0.2},{"t":10.5,"img":"ap","ay":0.3,"blur":true},{"t":18.9,"img":"bbc","ay":0.3,"blur":true}],
+ "ovs": [
+  {"k":"lt","a":0.4,"b":10.3,"text":"Une page se tourne","sub":"Deux ans après la polémique des JO de Paris"},
+  {"k":"big","a":13.3,"b":18.7,"text":"Jusqu'où peut aller Imane Khelif chez les pros ?","sub":"Écrivez-le en commentaire"},
+  {"k":"end","a":19.0,"b":22.64}
+ ]}
+}
