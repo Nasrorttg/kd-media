@@ -1,11 +1,11 @@
 import cv2, numpy as np, subprocess, sys, json
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W,H,FPS=1920,1080,30
-B='/home/claude/news37/'
+B='/home/claude/news38/'
 F='/usr/share/fonts/opentype/inter/Inter-'
 def font(w,s): return ImageFont.truetype(F+w+'.otf',s)
 RED=(214,40,40); WHITE=(255,255,255)
-CRED={'aj':'Photo : AFP via Al Jazeera','ap':'Photo : AP','bbc':'Photo : BBC Sport','dev':'Photo : Le Devoir','exp':'Photo : Express','fig':'Photo : Le Figaro'}
+CRED={'aj':'Photo : Getty via Al Jazeera','aa':'Photo : Anadolu','dne':'Photo : Daily News Egypt','fig':'Photo : Le Figaro','vin':'Photo : AFP via 20 Minutes','map':'Carte : Focus 360 / Natural Earth'}
 
 def cover(name, ay=0.5, blur=False):
     im=Image.open(B+'imgs/raw_'+name).convert('RGB')
@@ -27,7 +27,7 @@ def layer(): return Image.new('RGBA',(W,H),(0,0,0,0))
 def brand(credit):
     L=layer(); d=ImageDraw.Draw(L)
     d.rectangle((60,50,60+250,50+60),fill=RED); d.text((80,58),'FOCUS 360',font=font('Black',38),fill=WHITE)
-    d.rectangle((310,50,310+230,110),fill=(15,15,20,220)); d.text((328,64),'16.12.2026',font=font('SemiBold',30),fill=WHITE)
+    d.rectangle((310,50,310+230,110),fill=(15,15,20,220)); d.text((328,64),'17.12.2026',font=font('SemiBold',30),fill=WHITE)
     if credit:
         f=font('Medium',22); tw=d.textlength(credit,font=f)
         d.rectangle((W-tw-50,H-52,W-20,H-18),fill=(0,0,0,150)); d.text((W-tw-35,H-49),credit,font=f,fill=(230,230,230))
@@ -53,11 +53,24 @@ def big(text,sub=None,quote=False):
     return L
 def stat(title,rows,sub):
     L=layer(); d=ImageDraw.Draw(L); ft=font('Black',54); fr=font('Bold',62); fs=font('Medium',30)
-    h=110+len(rows)*100+70; x0=W-860; y0=(H-h)//2
+    h=110+len(rows)*100+70; bw=max([d.textlength(r,font=fr) for r in rows]+[d.textlength(title,font=ft)])+140; x0=W-80-max(780,int(bw)); y0=(H-h)//2
     d.rectangle((x0,y0,W-80,y0+h),fill=(10,10,16,225)); d.rectangle((x0,y0,W-80,y0+90),fill=RED)
     d.text((x0+40,y0+14),title,font=ft,fill=WHITE); y=y0+120
     for r in rows: d.rectangle((x0+40,y+22,x0+56,y+38),fill=RED); d.text((x0+80,y),r,font=fr,fill=WHITE); y+=100
     d.text((x0+40,y+10),sub,font=fs,fill=(200,200,200)); return L
+def timeline(title,items,sub):
+    L=layer(); d=ImageDraw.Draw(L); ft=font('Black',52); fy=font('Black',50); fx=font('SemiBold',38); fs=font('Medium',28)
+    d.rectangle((120,160,W-120,H-150),fill=(10,10,16,230)); d.rectangle((120,160,W-120,250),fill=RED)
+    d.text((160,176),title,font=ft,fill=WHITE)
+    x0,x1=280,W-280; y=500; d.line((x0,y,x1,y),fill=(255,255,255),width=6)
+    n=len(items)
+    for i,(yr,txt) in enumerate(items):
+        x=x0+(x1-x0)*i/(n-1); d.ellipse((x-18,y-18,x+18,y+18),fill=RED,outline=WHITE,width=4)
+        tw=d.textlength(yr,font=fy); d.text((x-tw/2,y-90),yr,font=fy,fill=(255,215,0))
+        ly=y+50
+        for l in wrap(d,txt,fx,(x1-x0)/(n-1)-20):
+            tw=d.textlength(l,font=fx); d.text((x-tw/2,ly),l,font=fx,fill=WHITE); ly+=48
+    d.text((160,H-200),sub,font=fs,fill=(200,200,200)); return L
 def endcard():
     L=layer(); d=ImageDraw.Draw(L)
     d.rectangle((W//2-330,330,W//2+330,450),fill=RED); f=font('Black',84); t='FOCUS 360'
@@ -80,7 +93,7 @@ def render(part, out):
     for o in P['ovs']:
         k=o['k']
         L={'lt':lambda:lt(o['text'],o.get('sub')),'big':lambda:big(o['text'],o.get('sub'),o.get('q',False)),
-           'stat':lambda:stat(o['text'],o['rows'],o['sub']),'end':endcard}[k]()
+           'stat':lambda:stat(o['text'],o['rows'],o['sub']),'tl':lambda:timeline(o['text'],o['rows'],o['sub']),'end':endcard}[k]()
         ovs.append((o['a'],o['b'],toarr(L)))
     p=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-',
         '-c:v','libx264','-preset','veryfast','-crf','19','-pix_fmt','yuv420p',out+'.tmp.mp4'],stdin=subprocess.PIPE)
@@ -116,7 +129,7 @@ if __name__=='__main__':
         c,a=toarr(brand(None if s.get('blur') else CRED[s['img']])); fr=fr*(1-a)+c*a
         for o in P['ovs']:
             if o['a']<=t<o['b']:
-                k2=o['k']; L={'lt':lambda:lt(o['text'],o.get('sub')),'big':lambda:big(o['text'],o.get('sub'),o.get('q',False)),'stat':lambda:stat(o['text'],o['rows'],o['sub']),'end':endcard}[k2]()
+                k2=o['k']; L={'lt':lambda:lt(o['text'],o.get('sub')),'big':lambda:big(o['text'],o.get('sub'),o.get('q',False)),'stat':lambda:stat(o['text'],o['rows'],o['sub']),'tl':lambda:timeline(o['text'],o['rows'],o['sub']),'end':endcard}[k2]()
                 c,a=toarr(L); fr=fr*(1-a)+c*a
         cv2.imwrite(sys.argv[4],np.clip(fr,0,255).astype(np.uint8),[cv2.IMWRITE_JPEG_QUALITY,85])
     else:

@@ -1,6 +1,9 @@
 import json,numpy as np,soundfile as sf
 d=json.load(open('words.json'))
-cuts={'partA':(4.22,4.74),'partB':(4.08,5.06),'partC':(4.1,5.0)}
+cuts={}
+for p,ws in d.items():
+    i=[k for k,w in enumerate(ws) if w[0].lower().startswith('pos')]
+    cuts[p]=(ws[i[0]][2],ws[i[0]+1][1]) if i and i[0]<20 else (0,0.01)
 for p,(a,b) in cuts.items():
     x,sr=sf.read(f'vo/{p}.wav',dtype='float32')
     seg=x[int(a*sr):int(b*sr)]; win=int(0.02*sr)

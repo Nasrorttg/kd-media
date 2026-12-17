@@ -1,0 +1,6 @@
+# Focus 360 news log (rebuilt 16/12/2026 after environment reset)
+- EP36 3sVV7qYm8Bc 15/12 Maza Fennec d'or (public)
+- EP37 bWLJkGlldXk 16/12 Khelif 1er combat pro, publishAt 19:00 worked (public). embeddable false by mistake, fixed 17/12.
+- EP38 17/12 Tebboune essais nucléaires + pas de CAN 2027/2028 (see ep38/meta.json)
+Pipeline: focus360/pipeline. Keys in /home/claude/.sec/keys.txt (not in repo). tts2.py now has no style prefix (Gemini read it aloud).
+Publishing: PUT '/videos?part=snippet,status' with status.publishAt right after upload (include embeddable true).

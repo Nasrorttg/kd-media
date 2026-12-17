@@ -1,30 +1,282 @@
 {
-"partA": {"dur": 43.71, "fadein": true,
- "shots": [{"t":0,"img":"bbc","ay":0.3},{"t":9.4,"img":"exp","ay":0.3,"blur":true},{"t":13.2,"img":"aj","ay":0.15,"z":"out"},{"t":19.2,"img":"fig","ay":0.3},{"t":22.2,"img":"dev","ay":0.3,"z":"out"},{"t":29.5,"img":"ap","ay":0.2},{"t":36.6,"img":"aj","ay":0.35}],
- "ovs": [
-  {"k":"big","a":0.0,"b":3.7,"q":true,"text":"« C'est bon, maintenant, la polémique est derrière moi »","sub":"Imane Khelif, après son premier combat pro (Eurosport)"},
-  {"k":"lt","a":3.9,"b":9.2,"text":"Imane Khelif gagne son premier combat pro","sub":"Paris, mardi 15 décembre"},
-  {"k":"big","a":9.5,"b":13.0,"text":"LE JOURNAL DU 16 DÉCEMBRE","sub":"Focus 360"},
-  {"k":"lt","a":13.4,"b":19.0,"text":"Maison de la Mutualité, Paris","sub":"Deux ans après l'or olympique de 2024"},
-  {"k":"lt","a":19.4,"b":22.1,"text":"Face à elle : Elsa Hemat","sub":"Boxeuse française"},
-  {"k":"big","a":24.2,"b":29.3,"text":"ARRÊT DE L'ARBITRE","sub":"6e et dernier round, à moins d'une minute de la fin"},
-  {"k":"big","a":29.6,"b":36.4,"q":true,"text":"« Je suis heureuse ce soir. J'ai beaucoup souffert durant ces deux dernières années »","sub":"Imane Khelif (RFI)"},
-  {"k":"lt","a":36.8,"b":43.4,"text":"Le président Tebboune félicite Khelif","sub":"Sources : El Khabar, APS"}
- ]},
-"partB": {"dur": 32.94,
- "shots": [{"t":0,"img":"fig","ay":0.3,"z":"out"},{"t":9.7,"img":"exp","ay":0.3},{"t":16.5,"img":"bbc","ay":0.6,"z":"out"},{"t":20.7,"img":"ap","ay":0.2},{"t":27.7,"img":"dev","ay":0.4,"blur":true}],
- "ovs": [
-  {"k":"stat","a":1.7,"b":9.5,"text":"ELSA HEMAT","rows":["44 ans","22 combats pros","Jamais arrêtée avant"],"sub":"Sources : Eurosport, RMC"},
-  {"k":"lt","a":10.0,"b":16.3,"text":"Arrêt au 6e round","sub":"Hemat furieuse après la décision"},
-  {"k":"lt","a":16.8,"b":20.5,"text":"Entre 1 000 et 2 000 spectateurs","sub":"Les chiffres varient selon les médias"},
-  {"k":"stat","a":21.0,"b":27.5,"text":"KHELIF, AMATEURS","rows":["56 combats","42 victoires"],"sub":"Source : Le Figaro"},
-  {"k":"big","a":27.9,"b":32.8,"text":"L'arbitre a-t-il eu raison d'arrêter le combat ?","sub":"Dites-le en commentaire"}
- ]},
-"partC": {"dur": 22.64,
- "shots": [{"t":0,"img":"aj","ay":0.2},{"t":10.5,"img":"ap","ay":0.3,"blur":true},{"t":18.9,"img":"bbc","ay":0.3,"blur":true}],
- "ovs": [
-  {"k":"lt","a":0.4,"b":10.3,"text":"Une page se tourne","sub":"Deux ans après la polémique des JO de Paris"},
-  {"k":"big","a":13.3,"b":18.7,"text":"Jusqu'où peut aller Imane Khelif chez les pros ?","sub":"Écrivez-le en commentaire"},
-  {"k":"end","a":19.0,"b":22.64}
- ]}
+ "partA": {
+  "dur": 49.85,
+  "fadein": true,
+  "shots": [
+   {
+    "t": 0,
+    "img": "fig",
+    "ay": 0.3
+   },
+   {
+    "t": 5.6,
+    "img": "vin",
+    "ay": 0.3,
+    "z": "out"
+   },
+   {
+    "t": 12.0,
+    "img": "aa",
+    "blur": true
+   },
+   {
+    "t": 15.6,
+    "img": "map",
+    "ay": 0.5
+   },
+   {
+    "t": 25.2,
+    "img": "dne",
+    "ay": 0.3,
+    "blur": true
+   },
+   {
+    "t": 35.4,
+    "img": "aa",
+    "ay": 0.2
+   },
+   {
+    "t": 43.3,
+    "img": "fig",
+    "ay": 0.4,
+    "z": "out"
+   }
+  ],
+  "ovs": [
+   {
+    "k": "big",
+    "a": 0.0,
+    "b": 5.5,
+    "q": true,
+    "text": "« C'est un droit qui ne sera pas perdu. Le temps viendra où l'indemnisation aura lieu »",
+    "sub": "Abdelmadjid Tebboune, mercredi 16 décembre"
+   },
+   {
+    "k": "lt",
+    "a": 5.8,
+    "b": 11.9,
+    "text": "Tebboune face à la presse algérienne",
+    "sub": "Entretien diffusé mercredi soir à la télévision"
+   },
+   {
+    "k": "big",
+    "a": 12.1,
+    "b": 15.5,
+    "text": "LE JOURNAL DU 17 DÉCEMBRE",
+    "sub": "Focus 360"
+   },
+   {
+    "k": "lt",
+    "a": 19.5,
+    "b": 25.0,
+    "text": "17 essais nucléaires français",
+    "sub": "Sahara algérien, de 1960 à 1966 (AFP)"
+   },
+   {
+    "k": "stat",
+    "a": 25.3,
+    "b": 35.2,
+    "text": "RETOMBÉES",
+    "rows": [
+     "Afrique de l'Ouest",
+     "Sud de l'Europe"
+    ],
+    "sub": "Documents déclassifiés en 2013 (AFP)"
+   },
+   {
+    "k": "big",
+    "a": 37.7,
+    "b": 43.2,
+    "q": true,
+    "text": "« doit payer, qu'elle le veuille ou non, et nettoyer »",
+    "sub": "Tebboune, à propos de la France (AFP)"
+   },
+   {
+    "k": "lt",
+    "a": 43.4,
+    "b": 46.6,
+    "text": "Une seule indemnisation réclamée",
+    "sub": "Celle des essais nucléaires (AFP)"
+   },
+   {
+    "k": "big",
+    "a": 46.7,
+    "b": 49.7,
+    "q": true,
+    "text": "« À part cela, nous ne demandons pas un centime »",
+    "sub": "Abdelmadjid Tebboune"
+   }
+  ]
+ },
+ "partB": {
+  "dur": 46.04,
+  "shots": [
+   {
+    "t": 0,
+    "img": "vin",
+    "blur": true
+   },
+   {
+    "t": 13.0,
+    "img": "aa",
+    "blur": true
+   },
+   {
+    "t": 21.3,
+    "img": "fig",
+    "ay": 0.3
+   },
+   {
+    "t": 32.5,
+    "img": "aa",
+    "ay": 0.3,
+    "z": "out"
+   },
+   {
+    "t": 39.8,
+    "img": "map",
+    "blur": true
+   }
+  ],
+  "ovs": [
+   {
+    "k": "tl",
+    "a": 0.3,
+    "b": 12.8,
+    "text": "ESSAIS NUCLÉAIRES : LE BRAS DE FER",
+    "rows": [
+     [
+      "1960-1966",
+      "17 essais au Sahara"
+     ],
+     [
+      "2013",
+      "Documents déclassifiés"
+     ],
+     [
+      "Mars 2026",
+      "Loi algérienne sur la colonisation"
+     ],
+     [
+      "Déc. 2026",
+      "Loi française, puis Conseil constitutionnel"
+     ]
+    ],
+    "sub": "Sources : AFP, TV5 Monde, Le Figaro"
+   },
+   {
+    "k": "stat",
+    "a": 13.3,
+    "b": 21.1,
+    "text": "VOTE À L'ASSEMBLÉE",
+    "rows": [
+     "203 pour",
+     "0 contre",
+     "99 abstentions"
+    ],
+    "sub": "Source : TV5 Monde"
+   },
+   {
+    "k": "lt",
+    "a": 21.6,
+    "b": 32.3,
+    "text": "Paris saisit le Conseil constitutionnel",
+    "sub": "Crainte d'indemniser des maladies sans lien"
+   },
+   {
+    "k": "lt",
+    "a": 32.7,
+    "b": 36.2,
+    "text": "Présidentielle française",
+    "sub": "Tebboune ne veut pas s'en mêler"
+   },
+   {
+    "k": "big",
+    "a": 36.4,
+    "b": 39.7,
+    "q": true,
+    "text": "« Nous travaillerons à l'avenir avec quiconque le peuple français choisira »",
+    "sub": "Abdelmadjid Tebboune (AFP)"
+   },
+   {
+    "k": "big",
+    "a": 40.0,
+    "b": 45.9,
+    "text": "La France doit-elle indemniser les victimes ?",
+    "sub": "Dites-le en commentaire"
+   }
+  ]
+ },
+ "partC": {
+  "dur": 36.8,
+  "shots": [
+   {
+    "t": 0,
+    "img": "aj",
+    "ay": 0.3
+   },
+   {
+    "t": 13.4,
+    "img": "dne",
+    "ay": 0.3,
+    "z": "out"
+   },
+   {
+    "t": 18.6,
+    "img": "aj",
+    "ay": 0.5,
+    "blur": true
+   },
+   {
+    "t": 28.0,
+    "img": "vin",
+    "blur": true
+   },
+   {
+    "t": 33.3,
+    "img": "fig",
+    "blur": true
+   }
+  ],
+  "ovs": [
+   {
+    "k": "lt",
+    "a": 2.0,
+    "b": 13.2,
+    "text": "Pas de CAN en Algérie en 2027 ni en 2028",
+    "sub": "Ni la CAN féminine (Al Jazeera, MEMO)"
+   },
+   {
+    "k": "lt",
+    "a": 13.6,
+    "b": 18.4,
+    "text": "Distingué par la CAF le 2 décembre",
+    "sub": "Cérémonie des CAF Awards à Lagos"
+   },
+   {
+    "k": "stat",
+    "a": 18.8,
+    "b": 27.9,
+    "text": "LA CAN ET L'ALGÉRIE",
+    "rows": [
+     "Une seule fois : 1990",
+     "2028 : pas d'hôte confirmé",
+     "L'Éthiopie candidate"
+    ],
+    "sub": "Source : Al Jazeera"
+   },
+   {
+    "k": "big",
+    "a": 28.1,
+    "b": 33.2,
+    "text": "L'Algérie a-t-elle raison de dire non à la CAN ?",
+    "sub": "Écrivez-le en commentaire"
+   },
+   {
+    "k": "end",
+    "a": 33.4,
+    "b": 36.8
+   }
+  ]
+ }
 }

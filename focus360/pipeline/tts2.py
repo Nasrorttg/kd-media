@@ -1,7 +1,7 @@
 import json,sys,base64,time,urllib.request,urllib.error,wave
 KEYS=[l.strip() for l in open('/home/claude/.sec/keys.txt') if l.strip()]
 voice=sys.argv[1]; segs=json.load(open(sys.argv[2]))
-PRE="Lis ce texte comme un présentateur de journal télévisé français, clair et posé : "
+PRE=""
 for name,text in segs.items():
     body=json.dumps({"contents":[{"parts":[{"text":PRE+text}]}],"generationConfig":{"responseModalities":["AUDIO"],"speechConfig":{"voiceConfig":{"prebuiltVoiceConfig":{"voiceName":voice}}}}}).encode()
     done=False
