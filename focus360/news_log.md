@@ -4,3 +4,6 @@
 - EP38 17/12 Tebboune essais nucléaires + pas de CAN 2027/2028 (see ep38/meta.json)
 Pipeline: focus360/pipeline. Keys in /home/claude/.sec/keys.txt (not in repo). tts2.py now has no style prefix (Gemini read it aloud).
 Publishing: PUT '/videos?part=snippet,status' with status.publishAt right after upload (include embeddable true).
+- EP38 ywJXLdGuZHU 17/12 Tebboune essais nucléaires + CAN, publishAt 19:00
+- 18/12 and 19/12 runs MISSED: the 18/12 trigger reached the session only on 20/12 (session asleep). Tony noticed.
+- EP39 20/12 recap 18-20/12 (Chaâl, Londres BTP, MCA Radès, tourisme), publish 17:00 Algiers on Tony's request

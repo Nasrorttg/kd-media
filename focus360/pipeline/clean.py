@@ -8,7 +8,7 @@ for p,(a,b) in cuts.items():
     x,sr=sf.read(f'vo/{p}.wav',dtype='float32')
     seg=x[int(a*sr):int(b*sr)]; win=int(0.02*sr)
     e=[np.sqrt((seg[i:i+win]**2).mean()) for i in range(0,len(seg)-win,win//2)]
-    c=int(a*sr)+int(np.argmin(e))*(win//2)
+    c=int(a*sr)+int(np.argmin(e))*(win//2) if len(e) else 0
     # find first sound after c
     y=x[c:]; env=np.convolve(np.abs(y),np.ones(240)/240,'same'); th=0.02*env.max()
     s=max(0,np.argmax(env>th)-int(0.12*sr)); y=y[s:]
