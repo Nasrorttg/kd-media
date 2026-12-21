@@ -1,11 +1,11 @@
 import cv2, numpy as np, subprocess, sys, json
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W,H,FPS=1920,1080,30
-B='/home/claude/news39/'
+B='/home/claude/news40/'
 F='/usr/share/fonts/opentype/inter/Inter-'
 def font(w,s): return ImageFont.truetype(F+w+'.otf',s)
 RED=(214,40,40); WHITE=(255,255,255)
-CRED={'cnews':'Capture X via CNews','rfi':'Photo : AFP via RFI','fm':'Photo : Foot Mercato','bbc':'Image : BBC News','tsa':'Photo : TSA Diasporas','goal':'Photo : Imago via Goal','sna':'Photo : Sport News Africa','me':'Photo : Maghreb Émergent','ae':'Photo : Algérie Eco'}
+CRED={'tsa':'Photo : TSA','ew':'Photo : El Watan','ewc':'Photo : DGSN via El Watan','lnt':'Photo : La Nouvelle Tribune','dt':'Photo : Daily Trust','mec':'Illustration : Maghreb Émergent','rac':'Photo : Radio Algérienne','map':'Carte : Focus 360 / Natural Earth (tracé indicatif)'}
 
 def cover(name, ay=0.5, blur=False):
     im=Image.open(B+'imgs/raw_'+name).convert('RGB')
@@ -27,7 +27,7 @@ def layer(): return Image.new('RGBA',(W,H),(0,0,0,0))
 def brand(credit):
     L=layer(); d=ImageDraw.Draw(L)
     d.rectangle((60,50,60+250,50+60),fill=RED); d.text((80,58),'FOCUS 360',font=font('Black',38),fill=WHITE)
-    d.rectangle((310,50,310+230,110),fill=(15,15,20,220)); d.text((328,64),'20.12.2026',font=font('SemiBold',30),fill=WHITE)
+    d.rectangle((310,50,310+230,110),fill=(15,15,20,220)); d.text((328,64),'21.12.2026',font=font('SemiBold',30),fill=WHITE)
     if credit:
         f=font('Medium',22); tw=d.textlength(credit,font=f)
         d.rectangle((W-tw-50,H-52,W-20,H-18),fill=(0,0,0,150)); d.text((W-tw-35,H-49),credit,font=f,fill=(230,230,230))

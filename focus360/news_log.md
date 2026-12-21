@@ -7,3 +7,5 @@ Publishing: PUT '/videos?part=snippet,status' with status.publishAt right after 
 - EP38 ywJXLdGuZHU 17/12 Tebboune essais nucléaires + CAN, publishAt 19:00
 - 18/12 and 19/12 runs MISSED: the 18/12 trigger reached the session only on 20/12 (session asleep). Tony noticed.
 - EP39 20/12 recap 18-20/12 (Chaâl, Londres BTP, MCA Radès, tourisme), publish 17:00 Algiers on Tony's request
+- EP39 oqJCppeZNlk 20/12 recap, publishAt 17:00 Algiers
+- EP40 21/12 Oued Mouilah ONU + drogue + bus MCA + anticancéreux. Weekday: proxy quota already exhausted at 15:41 (403 quotaExceeded), so publishAt PUT impossible; MULTIPART has no publishAt param.

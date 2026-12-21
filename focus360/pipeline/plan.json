@@ -1,155 +1,121 @@
 {
  "partA": {
-  "dur": 59.93,
+  "dur": 50.01,
   "fadein": true,
   "shots": [
    {
     "t": 0,
-    "img": "cnews",
-    "ay": 0.4
-   },
-   {
-    "t": 6.0,
-    "img": "rfi",
-    "ay": 0.2
-   },
-   {
-    "t": 8.8,
-    "img": "fm",
-    "blur": true
-   },
-   {
-    "t": 15.0,
-    "img": "fm",
+    "img": "tsa",
     "ay": 0.5
    },
    {
-    "t": 24.4,
-    "img": "cnews",
-    "ay": 0.6,
-    "z": "out"
+    "t": 6.4,
+    "img": "map",
+    "ay": 0.5
    },
    {
-    "t": 34.0,
-    "img": "rfi",
-    "ay": 0.3,
-    "z": "out"
+    "t": 16.3,
+    "img": "ew",
+    "ay": 0.3
    },
    {
-    "t": 46.5,
-    "img": "fm",
-    "ay": 0.3,
+    "t": 21.6,
+    "img": "tsa",
     "blur": true
    },
    {
-    "t": 53.9,
-    "img": "cnews",
+    "t": 33.1,
+    "img": "ew",
     "blur": true
+   },
+   {
+    "t": 43.6,
+    "img": "map",
+    "ay": 0.5,
+    "z": "out"
    }
   ],
   "ovs": [
    {
     "k": "big",
-    "a": 0.3,
-    "b": 5.8,
-    "text": "UN GARDIEN ALGÉRIEN AU SECOURS D'UN ADVERSAIRE",
-    "sub": "CR Belouizdad - AS Maniema Union, 18 décembre"
-   },
-   {
-    "k": "lt",
-    "a": 6.1,
-    "b": 8.7,
-    "text": "Farid Chaâl",
-    "sub": "Gardien du CR Belouizdad, 32 ans"
+    "a": 0.2,
+    "b": 3.4,
+    "text": "L'ALGÉRIE ALERTE L'ONU",
+    "sub": "Pollution de l'oued Mouilah"
    },
    {
     "k": "big",
-    "a": 9.0,
-    "b": 14.8,
-    "text": "CE QU'IL NE FALLAIT PAS MANQUER",
-    "sub": "Focus 360, du 18 au 20 décembre"
+    "a": 3.6,
+    "b": 6.3,
+    "text": "LE JOURNAL DU 21 DÉCEMBRE",
+    "sub": "Focus 360"
    },
    {
     "k": "lt",
-    "a": 15.2,
-    "b": 24.2,
-    "text": "Coupe de la Confédération CAF",
-    "sub": "CR Belouizdad - AS Maniema Union (RD Congo)"
+    "a": 6.7,
+    "b": 10.6,
+    "text": "Genève : Idris Latreche alerte l'ONU",
+    "sub": "Ambassadeur d'Algérie (TSA, El Watan)"
    },
    {
     "k": "lt",
-    "a": 24.6,
-    "b": 33.8,
-    "text": "78e minute : un défenseur s'effondre",
-    "sub": "L'arbitre laisse jouer"
+    "a": 16.5,
+    "b": 21.4,
+    "text": "Barrage de Hammam Boughrara",
+    "sub": "Eau potable et irrigation de la région"
+   },
+   {
+    "k": "big",
+    "a": 24.8,
+    "b": 33.0,
+    "q": true,
+    "text": "« l'Algérie a été confrontée, à ses frontières ouest, à de graves préoccupations environnementales dues à la pollution des ressources hydriques partagées »",
+    "sub": "Idris Latreche, ambassadeur à Genève"
    },
    {
     "k": "stat",
-    "a": 37.8,
-    "b": 46.3,
-    "text": "LE GESTE DE CHAÂL",
+    "a": 33.3,
+    "b": 43.4,
+    "text": "CE QUE DÉNONCE ALGER",
     "rows": [
-     "Empêcher d'avaler la langue",
-     "Position latérale de sécurité",
-     "Attendre les soigneurs"
+     "Déchets industriels",
+     "Eaux usées mal traitées",
+     "Ouvrages sans concertation"
     ],
-    "sub": "Sources : Foot Mercato, CNews"
-   },
-   {
-    "k": "lt",
-    "a": 46.7,
-    "b": 53.7,
-    "text": "Joueur évacué, conscient",
-    "sub": "Le CRB gagne 2-0"
+    "sub": "Sources : TSA, El Watan"
    },
    {
     "k": "big",
-    "a": 53.9,
-    "b": 59.8,
+    "a": 45.9,
+    "b": 49.9,
     "q": true,
-    "text": "« pour son geste de secours envers notre défenseur »",
-    "sub": "AS Maniema Union, sur X (via CNews)"
+    "text": "« la pollution des eaux territoriales algériennes est inacceptable »",
+    "sub": "Abdelmadjid Tebboune (El Watan, APS)"
    }
   ]
  },
  "partB": {
-  "dur": 52.41,
+  "dur": 35.86,
   "shots": [
    {
     "t": 0,
-    "img": "bbc",
-    "ay": 0.4
-   },
-   {
-    "t": 7.3,
-    "img": "tsa",
+    "img": "ewc",
     "ay": 0.5
    },
    {
-    "t": 15.4,
-    "img": "bbc",
+    "t": 9.6,
+    "img": "lnt",
     "blur": true
    },
    {
-    "t": 24.4,
+    "t": 19.9,
+    "img": "lnt",
+    "ay": 0.4,
+    "z": "out"
+   },
+   {
+    "t": 30.2,
     "img": "tsa",
-    "blur": true
-   },
-   {
-    "t": 28.2,
-    "img": "sna",
-    "ay": 0.3
-   },
-   {
-    "t": 39.9,
-    "img": "goal",
-    "ay": 0.5,
-    "blur": true
-   },
-   {
-    "t": 45.9,
-    "img": "sna",
-    "ay": 0.3,
     "blur": true
    }
   ],
@@ -157,120 +123,151 @@
    {
     "k": "lt",
     "a": 0.2,
-    "b": 7.2,
-    "text": "Londres : 23 policiers visés par une enquête",
-    "sub": "Sources : BBC, TSA"
-   },
-   {
-    "k": "lt",
-    "a": 7.5,
-    "b": 15.3,
-    "text": "Consigne de cibler les Algériens ?",
-    "sub": "Selon l'enquête, lors d'un briefing le 6 mars"
+    "b": 9.4,
+    "text": "Coup de filet record contre la drogue",
+    "sub": "Réseau transnational démantelé (DGSN)"
    },
    {
     "k": "stat",
-    "a": 15.5,
-    "b": 24.3,
-    "text": "L'ENQUÊTE",
+    "a": 9.8,
+    "b": 19.7,
+    "text": "SAISIES",
     "rows": [
-     "23 policiers concernés",
-     "3 sergents : faute grave",
-     "Sanctions pas automatiques"
+     "112 kg de cocaïne",
+     "201 kg d'ecstasy",
+     "726 000 gélules de prégabaline",
+     "21 arrestations"
     ],
-    "sub": "Source : BBC (IOPC)"
+    "sub": "Sources : El Watan, La Nouvelle Tribune"
+   },
+   {
+    "k": "lt",
+    "a": 20.1,
+    "b": 30.0,
+    "text": "Des chefs du réseau au Maroc",
+    "sub": "Et en Europe, avec des banques aux Émirats (DGSN)"
    },
    {
     "k": "big",
-    "a": 24.5,
-    "b": 28.1,
-    "text": "Que pensez-vous de cette affaire ?",
+    "a": 30.3,
+    "b": 35.7,
+    "text": "Que pensez-vous de ces deux affaires ?",
     "sub": "Dites-le en commentaire"
-   },
-   {
-    "k": "lt",
-    "a": 29.5,
-    "b": 39.8,
-    "text": "Club Africain 0-1 MC Alger",
-    "sub": "Ligue des champions CAF, Radès, samedi"
-   },
-   {
-    "k": "lt",
-    "a": 40.0,
-    "b": 45.8,
-    "text": "Coup d'envoi retardé",
-    "sub": "Supporters du MCA entrés dans le stade"
-   },
-   {
-    "k": "stat",
-    "a": 46.0,
-    "b": 52.3,
-    "text": "GROUPE B",
-    "rows": [
-     "1. Zamalek : 9 pts",
-     "2. MC Alger : 6 pts",
-     "3. Club Africain : 3 pts",
-     "4. Young Africans : 0 pt"
-    ],
-    "sub": "Source : Daily News Egypt"
    }
   ]
  },
  "partC": {
-  "dur": 30.35,
+  "dur": 31.06,
   "shots": [
    {
     "t": 0,
-    "img": "me",
+    "img": "dt",
     "ay": 0.5
    },
    {
-    "t": 9.5,
-    "img": "ae",
-    "ay": 0.4,
-    "z": "out"
-   },
-   {
-    "t": 20.3,
-    "img": "me",
+    "t": 12.6,
+    "img": "dt",
     "blur": true
    },
    {
-    "t": 26.3,
-    "img": "ae",
+    "t": 20.2,
+    "img": "dt",
+    "ay": 0.3,
+    "z": "out"
+   },
+   {
+    "t": 27.8,
+    "img": "dt",
     "blur": true
    }
   ],
   "ovs": [
    {
+    "k": "lt",
+    "a": 0.3,
+    "b": 12.4,
+    "text": "Drame pour les supporters du MCA",
+    "sub": "Bus renversé à Jendouba, en Tunisie"
+   },
+   {
     "k": "stat",
-    "a": 1.9,
-    "b": 9.4,
-    "text": "TOURISME 2026",
+    "a": 12.8,
+    "b": 20.0,
+    "text": "LE BILAN",
     "rows": [
-     "4,7 millions de visiteurs",
-     "2,5 millions d'étrangers"
+     "1 mort, âgé de 18 ans",
+     "Au moins 20 blessés",
+     "Dont 3 dans un état grave"
     ],
-    "sub": "Jusqu'en octobre (Maghreb Émergent, Algérie Eco)"
+    "sub": "Sources : TV5 Monde, Daily Trust"
    },
    {
     "k": "lt",
-    "a": 9.7,
-    "b": 20.2,
-    "text": "Festival du tourisme saharien à Adrar",
-    "sub": "Chiffres de la ministre Houria Meddahi"
+    "a": 20.4,
+    "b": 27.6,
+    "text": "20 ambulances et 18 médecins",
+    "sub": "Envoyés sur ordre du président Tebboune"
+   },
+   {
+    "k": "lt",
+    "a": 27.9,
+    "b": 30.9,
+    "text": "Condoléances du MC Alger",
+    "sub": "À la famille de la victime"
+   }
+  ]
+ },
+ "partD": {
+  "dur": 30.76,
+  "shots": [
+   {
+    "t": 0,
+    "img": "rac",
+    "ay": 0.4
+   },
+   {
+    "t": 11.6,
+    "img": "mec",
+    "blur": true
+   },
+   {
+    "t": 21.8,
+    "img": "rac",
+    "blur": true
+   },
+   {
+    "t": 26.8,
+    "img": "mec",
+    "blur": true
+   }
+  ],
+  "ovs": [
+   {
+    "k": "lt",
+    "a": 0.3,
+    "b": 11.4,
+    "text": "Couloir vert pour les anticancéreux",
+    "sub": "Conseil des ministres, dimanche 20 décembre"
    },
    {
     "k": "big",
-    "a": 20.4,
-    "b": 26.2,
-    "text": "Quelle région d'Algérie faire découvrir ?",
+    "a": 12.9,
+    "b": 21.6,
+    "q": true,
+    "text": "« l'indisponibilité de certains médicaments destinés aux cas urgents, notamment aux patients atteints de cancer, constitue un crime à l'encontre des malades »",
+    "sub": "Abdelmadjid Tebboune (Conseil des ministres)"
+   },
+   {
+    "k": "big",
+    "a": 21.9,
+    "b": 26.7,
+    "text": "Cette mesure suffira-t-elle ?",
     "sub": "Écrivez-le en commentaire"
    },
    {
     "k": "end",
-    "a": 26.4,
-    "b": 30.35
+    "a": 26.9,
+    "b": 30.76
    }
   ]
  }
