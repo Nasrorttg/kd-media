@@ -1,35 +1,144 @@
 {
  "partA": {
-  "dur": 50.01,
+  "dur": 48.37,
   "fadein": true,
   "shots": [
    {
     "t": 0,
-    "img": "tsa",
+    "img": "vn",
     "ay": 0.5
    },
    {
-    "t": 6.4,
+    "t": 8.3,
+    "img": "trt",
+    "blur": true
+   },
+   {
+    "t": 11.4,
+    "img": "reu",
+    "ay": 0.3
+   },
+   {
+    "t": 18.6,
+    "img": "vn",
+    "blur": true
+   },
+   {
+    "t": 28.0,
+    "img": "vn",
+    "ay": 0.5,
+    "z": "out"
+   },
+   {
+    "t": 32.2,
+    "img": "trt",
+    "ay": 0.3
+   },
+   {
+    "t": 39.0,
+    "img": "trt",
+    "ay": 0.5,
+    "z": "out"
+   },
+   {
+    "t": 43.3,
+    "img": "vn",
+    "blur": true
+   }
+  ],
+  "ovs": [
+   {
+    "k": "big",
+    "a": 0.2,
+    "b": 8.2,
+    "text": "SANS VISA JUSQU'À FIN 2027",
+    "sub": "Pour les binationaux au passeport algérien expiré",
+    "q": false
+   },
+   {
+    "k": "big",
+    "a": 8.4,
+    "b": 11.3,
+    "text": "LE JOURNAL DU 22 DÉCEMBRE",
+    "sub": "Focus 360",
+    "q": false
+   },
+   {
+    "k": "lt",
+    "a": 11.6,
+    "b": 18.5,
+    "text": "Annonce du ministère des Affaires étrangères",
+    "sub": "21 décembre (APS, VisasNews)"
+   },
+   {
+    "k": "stat",
+    "a": 18.8,
+    "b": 27.9,
+    "text": "LES 2 DOCUMENTS",
+    "rows": [
+     "Passeport étranger valide",
+     "Passeport ou CNIBE algérien",
+     "Même périmé"
+    ],
+    "sub": "Source : MAE via APS, VisasNews"
+   },
+   {
+    "k": "lt",
+    "a": 28.2,
+    "b": 32.1,
+    "text": "Mêmes documents à l'entrée et à la sortie",
+    "sub": "Condition fixée par les autorités"
+   },
+   {
+    "k": "lt",
+    "a": 32.4,
+    "b": 38.9,
+    "text": "Enfants de 15 ans ou moins concernés",
+    "sub": "Avec livret de famille ou acte de naissance"
+   },
+   {
+    "k": "lt",
+    "a": 39.1,
+    "b": 43.2,
+    "text": "Mesure en place depuis mai 2024",
+    "sub": "Déjà prolongée plusieurs fois"
+   },
+   {
+    "k": "big",
+    "a": 43.4,
+    "b": 48.2,
+    "text": "Allez-vous rentrer au pays en 2027 ?",
+    "sub": "Dites-le en commentaire",
+    "q": false
+   }
+  ]
+ },
+ "partB": {
+  "dur": 32.58,
+  "shots": [
+   {
+    "t": 0,
     "img": "map",
     "ay": 0.5
    },
    {
-    "t": 16.3,
-    "img": "ew",
+    "t": 10.2,
+    "img": "reu",
+    "ay": 0.3,
+    "z": "out"
+   },
+   {
+    "t": 17.0,
+    "img": "reu",
+    "blur": true
+   },
+   {
+    "t": 20.8,
+    "img": "trt",
     "ay": 0.3
    },
    {
-    "t": 21.6,
-    "img": "tsa",
-    "blur": true
-   },
-   {
-    "t": 33.1,
-    "img": "ew",
-    "blur": true
-   },
-   {
-    "t": 43.6,
+    "t": 28.4,
     "img": "map",
     "ay": 0.5,
     "z": "out"
@@ -37,237 +146,122 @@
   ],
   "ovs": [
    {
-    "k": "big",
+    "k": "lt",
     "a": 0.2,
-    "b": 3.4,
-    "text": "L'ALGÉRIE ALERTE L'ONU",
-    "sub": "Pollution de l'oued Mouilah"
-   },
-   {
-    "k": "big",
-    "a": 3.6,
-    "b": 6.3,
-    "text": "LE JOURNAL DU 21 DÉCEMBRE",
-    "sub": "Focus 360"
+    "b": 10.1,
+    "text": "6 otages chinois récupérés",
+    "sub": "Enlevés au Mali, détenus plus d'un an"
    },
    {
     "k": "lt",
-    "a": 6.7,
-    "b": 10.6,
-    "text": "Genève : Idris Latreche alerte l'ONU",
-    "sub": "Ambassadeur d'Algérie (TSA, El Watan)"
-   },
-   {
-    "k": "lt",
-    "a": 16.5,
-    "b": 21.4,
-    "text": "Barrage de Hammam Boughrara",
-    "sub": "Eau potable et irrigation de la région"
-   },
-   {
-    "k": "big",
-    "a": 24.8,
-    "b": 33.0,
-    "q": true,
-    "text": "« l'Algérie a été confrontée, à ses frontières ouest, à de graves préoccupations environnementales dues à la pollution des ressources hydriques partagées »",
-    "sub": "Idris Latreche, ambassadeur à Genève"
+    "a": 10.4,
+    "b": 16.9,
+    "text": "Opération de l'armée algérienne",
+    "sub": "Selon le ministère de la Défense (Reuters)"
    },
    {
     "k": "stat",
-    "a": 33.3,
-    "b": 43.4,
-    "text": "CE QUE DÉNONCE ALGER",
+    "a": 17.1,
+    "b": 20.7,
+    "text": "LES OTAGES",
     "rows": [
-     "Déchets industriels",
-     "Eaux usées mal traitées",
-     "Ouvrages sans concertation"
+     "6 ressortissants chinois",
+     "Soignés, en bonne santé"
     ],
-    "sub": "Sources : TSA, El Watan"
-   },
-   {
-    "k": "big",
-    "a": 45.9,
-    "b": 49.9,
-    "q": true,
-    "text": "« la pollution des eaux territoriales algériennes est inacceptable »",
-    "sub": "Abdelmadjid Tebboune (El Watan, APS)"
-   }
-  ]
- },
- "partB": {
-  "dur": 35.86,
-  "shots": [
-   {
-    "t": 0,
-    "img": "ewc",
-    "ay": 0.5
-   },
-   {
-    "t": 9.6,
-    "img": "lnt",
-    "blur": true
-   },
-   {
-    "t": 19.9,
-    "img": "lnt",
-    "ay": 0.4,
-    "z": "out"
-   },
-   {
-    "t": 30.2,
-    "img": "tsa",
-    "blur": true
-   }
-  ],
-  "ovs": [
-   {
-    "k": "lt",
-    "a": 0.2,
-    "b": 9.4,
-    "text": "Coup de filet record contre la drogue",
-    "sub": "Réseau transnational démantelé (DGSN)"
-   },
-   {
-    "k": "stat",
-    "a": 9.8,
-    "b": 19.7,
-    "text": "SAISIES",
-    "rows": [
-     "112 kg de cocaïne",
-     "201 kg d'ecstasy",
-     "726 000 gélules de prégabaline",
-     "21 arrestations"
-    ],
-    "sub": "Sources : El Watan, La Nouvelle Tribune"
+    "sub": "Source : MDN via Reuters"
    },
    {
     "k": "lt",
-    "a": 20.1,
-    "b": 30.0,
-    "text": "Des chefs du réseau au Maroc",
-    "sub": "Et en Europe, avec des banques aux Émirats (DGSN)"
+    "a": 21.0,
+    "b": 28.3,
+    "text": "Ahmed Attaf informe l'ambassadeur de Chine",
+    "sub": "Pékin remercie l'Algérie (TRT)"
    },
    {
-    "k": "big",
-    "a": 30.3,
-    "b": 35.7,
-    "text": "Que pensez-vous de ces deux affaires ?",
-    "sub": "Dites-le en commentaire"
+    "k": "lt",
+    "a": 28.5,
+    "b": 32.4,
+    "text": "Lieu et déroulé non précisés",
+    "sub": "Aucun détail officiel"
    }
   ]
  },
  "partC": {
-  "dur": 31.06,
+  "dur": 37.51,
   "shots": [
    {
     "t": 0,
-    "img": "dt",
-    "ay": 0.5
+    "img": "apa",
+    "ay": 0.3
    },
    {
-    "t": 12.6,
-    "img": "dt",
+    "t": 12.9,
+    "img": "apa",
     "blur": true
    },
    {
     "t": 20.2,
-    "img": "dt",
-    "ay": 0.3,
+    "img": "apa",
+    "ay": 0.6,
     "z": "out"
    },
    {
-    "t": 27.8,
-    "img": "dt",
+    "t": 28.4,
+    "img": "reu",
+    "blur": true
+   },
+   {
+    "t": 33.9,
+    "img": "trt",
     "blur": true
    }
   ],
   "ovs": [
    {
     "k": "lt",
-    "a": 0.3,
-    "b": 12.4,
-    "text": "Drame pour les supporters du MCA",
-    "sub": "Bus renversé à Jendouba, en Tunisie"
+    "a": 2.0,
+    "b": 12.8,
+    "text": "Kamel Chikhi condamné à perpétuité",
+    "sub": "Tribunal de Dar El Beïda, 21 décembre"
    },
    {
     "k": "stat",
-    "a": 12.8,
-    "b": 20.0,
-    "text": "LE BILAN",
+    "a": 13.0,
+    "b": 20.1,
+    "text": "L'AFFAIRE",
     "rows": [
-     "1 mort, âgé de 18 ans",
-     "Au moins 20 blessés",
-     "Dont 3 dans un état grave"
+     "Environ 700 kg de cocaïne",
+     "Port d'Oran, mai 2018",
+     "Cachés dans de la viande"
     ],
-    "sub": "Sources : TV5 Monde, Daily Trust"
+    "sub": "Sources : APA, Le Figaro"
    },
    {
     "k": "lt",
-    "a": 20.4,
-    "b": 27.6,
-    "text": "20 ambulances et 18 médecins",
-    "sub": "Envoyés sur ordre du président Tebboune"
+    "a": 20.3,
+    "b": 25.9,
+    "text": "Un complice, même peine",
+    "sub": "Deux frères condamnés à 20 ans chacun"
    },
    {
     "k": "lt",
-    "a": 27.9,
-    "b": 30.9,
-    "text": "Condoléances du MC Alger",
-    "sub": "À la famille de la victime"
-   }
-  ]
- },
- "partD": {
-  "dur": 30.76,
-  "shots": [
-   {
-    "t": 0,
-    "img": "rac",
-    "ay": 0.4
-   },
-   {
-    "t": 11.6,
-    "img": "mec",
-    "blur": true
-   },
-   {
-    "t": 21.8,
-    "img": "rac",
-    "blur": true
-   },
-   {
-    "t": 26.8,
-    "img": "mec",
-    "blur": true
-   }
-  ],
-  "ovs": [
-   {
-    "k": "lt",
-    "a": 0.3,
-    "b": 11.4,
-    "text": "Couloir vert pour les anticancéreux",
-    "sub": "Conseil des ministres, dimanche 20 décembre"
+    "a": 26.0,
+    "b": 28.3,
+    "text": "Biens confisqués",
+    "sub": "Sur ordre du tribunal (APA, El Khabar)"
    },
    {
     "k": "big",
-    "a": 12.9,
-    "b": 21.6,
-    "q": true,
-    "text": "« l'indisponibilité de certains médicaments destinés aux cas urgents, notamment aux patients atteints de cancer, constitue un crime à l'encontre des malades »",
-    "sub": "Abdelmadjid Tebboune (Conseil des ministres)"
-   },
-   {
-    "k": "big",
-    "a": 21.9,
-    "b": 26.7,
-    "text": "Cette mesure suffira-t-elle ?",
-    "sub": "Écrivez-le en commentaire"
+    "a": 28.5,
+    "b": 33.8,
+    "text": "Cette condamnation ferme-t-elle le dossier ?",
+    "sub": "Écrivez-le en commentaire",
+    "q": false
    },
    {
     "k": "end",
-    "a": 26.9,
-    "b": 30.76
+    "a": 34.0,
+    "b": 37.51
    }
   ]
  }
