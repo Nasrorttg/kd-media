@@ -13,3 +13,4 @@ Publishing: PUT '/videos?part=snippet,status' with status.publishAt right after 
 - EP41 22/12 binationaux sans visa 2027 + otages chinois + Chikhi
 - EP41 fOyZxGrY5s4 22/12 binationaux visa 2027
 - EP42 23/12 FIRST with teaser/open-loop format (Air Algérie 56 avions first, Jardim offer kept for the end). Tony schedules publish himself today.
+- EP42L 23/12 LONG version (8 min, 6 TTS blocks, buildplan.py with word cues) on Tony's request; replaces short EP42.

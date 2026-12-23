@@ -1,11 +1,11 @@
 import cv2, numpy as np, subprocess, sys, json
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W,H,FPS=1920,1080,30
-B='/home/claude/news42/'
+B='/home/claude/news43/'
 F='/usr/share/fonts/opentype/inter/Inter-'
 def font(w,s): return ImageFont.truetype(F+w+'.otf',s)
 RED=(214,40,40); WHITE=(255,255,255)
-CRED={'tsa':'Photo : TSA','vv':'Photo : Visas & Voyages Algérie','a360':'Photo : Algérie360','af':'Photo : Afrik-Foot'}
+CRED={'tsa':'Photo : TSA','vv':'Photo : Visas & Voyages Algérie','a360':'Photo : Algérie360','af':'Photo : Afrik-Foot','ne':'Photo : Pexels via Le Nouvel Économiste','apcs':'Photo : Radio algérienne','figb':'Photo : Le Figaro','uly':'Photo : Ulysse','tax':'Photo : Visas & Voyages Algérie','tun':'Photo : Visas & Voyages Algérie','kap':'Photo : Kapitalis','fa':'Photo : Financial Afrik','tsah':'Photo : TSA','maps':'Carte : Focus 360 / Natural Earth','mapw':'Carte : Focus 360 / Natural Earth (tracé indicatif)'}
 
 def cover(name, ay=0.5, blur=False):
     im=Image.open(B+'imgs/raw_'+name).convert('RGB')

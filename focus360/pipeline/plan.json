@@ -1,152 +1,624 @@
 {
  "partA": {
-  "dur": 54.66,
+  "dur": 118.49,
   "fadein": true,
   "shots": [
    {
     "t": 0,
-    "img": "tsa",
-    "ay": 0.5
+    "img": "tsa"
    },
    {
-    "t": 8.1,
+    "t": 9.38,
     "img": "a360",
-    "ay": 0.3,
     "blur": true
    },
    {
-    "t": 15.4,
+    "t": 19.48,
     "img": "vv",
     "blur": true
    },
    {
-    "t": 18.3,
-    "img": "vv",
-    "ay": 0.5
+    "t": 23.14,
+    "img": "vv"
    },
    {
-    "t": 29.4,
+    "t": 33.92,
     "img": "tsa",
-    "ay": 0.5,
+    "z": "out",
+    "ay": 0.4
+   },
+   {
+    "t": 42.94,
+    "img": "ne"
+   },
+   {
+    "t": 49.2,
+    "img": "vv",
+    "ay": 0.7,
     "z": "out"
    },
    {
-    "t": 34.2,
-    "img": "vv",
-    "blur": true
-   },
-   {
-    "t": 44.9,
+    "t": 52.1,
     "img": "tsa",
     "blur": true
    },
    {
-    "t": 51.4,
-    "img": "af",
+    "t": 63.44,
+    "img": "vv",
+    "ay": 0.3
+   },
+   {
+    "t": 74.02,
+    "img": "ne",
+    "z": "out"
+   },
+   {
+    "t": 78.58,
+    "img": "tsa",
     "blur": true
+   },
+   {
+    "t": 94.04,
+    "img": "vv",
+    "ay": 0.5
+   },
+   {
+    "t": 99.34,
+    "img": "ne",
+    "blur": true
+   },
+   {
+    "t": 105.76,
+    "img": "apcs"
    }
   ],
   "ovs": [
    {
     "k": "big",
     "a": 0.2,
-    "b": 8.0,
+    "b": 9.180000000000001,
     "text": "56 AVIONS",
     "sub": "La plus grosse commande de l'histoire d'Air Algérie",
     "q": false
    },
    {
     "k": "big",
-    "a": 8.2,
-    "b": 15.3,
+    "a": 9.48,
+    "b": 19.28,
     "text": "À LA FIN DE CE JOURNAL",
     "sub": "L'offre de la FAF à l'entraîneur qui a lancé Mbappé",
     "q": false
    },
    {
     "k": "big",
-    "a": 15.5,
-    "b": 18.2,
+    "a": 19.580000000000002,
+    "b": 22.84,
     "text": "LE JOURNAL DU 23 DÉCEMBRE",
     "sub": "Focus 360",
     "q": false
    },
    {
     "k": "lt",
-    "a": 18.5,
-    "b": 29.3,
+    "a": 23.44,
+    "b": 42.04,
     "text": "Appel d'offres début janvier 2027",
     "sub": "PDG Hamza Benhamouda (TSA, Nouvel Économiste)"
    },
    {
     "k": "lt",
-    "a": 29.5,
-    "b": 34.1,
+    "a": 43.14,
+    "b": 51.9,
     "text": "Livraisons jusqu'en 2035",
     "sub": "Montant non dévoilé"
    },
    {
     "k": "stat",
-    "a": 34.3,
-    "b": 44.8,
-    "text": "AIR ALGÉRIE EN CHIFFRES",
+    "a": 52.1,
+    "b": 63.239999999999995,
+    "text": "LA FLOTTE AUJOURD'HUI",
     "rows": [
      "83 avions",
-     "13 reçus en 2026",
-     "9,2 millions de passagers",
-     "Objectif 2027 : 10 millions"
+     "68 Air Algérie",
+     "15 Domestic Airlines"
     ],
     "sub": "Sources : TSA, Visas & Voyages Algérie"
    },
    {
-    "k": "big",
-    "a": 45.0,
-    "b": 51.3,
-    "text": "Prix plus bas ou plus de lignes ?",
-    "sub": "Dites-le en commentaire",
-    "q": false
+    "k": "lt",
+    "a": 63.64,
+    "b": 78.28,
+    "text": "13 avions reçus en 2026",
+    "sub": "A330-900, 737 MAX, ATR 72-600"
    },
    {
-    "k": "big",
-    "a": 51.5,
-    "b": 54.5,
-    "text": "ON Y ARRIVE",
-    "sub": "L'offre faite à l'entraîneur de Mbappé",
-    "q": false
+    "k": "stat",
+    "a": 78.58,
+    "b": 93.84,
+    "text": "PASSAGERS",
+    "rows": [
+     "2025 : 8,8 millions",
+     "2026 : 9,2 millions",
+     "Espéré : 9,8 millions"
+    ],
+    "sub": "Source : Le Nouvel Économiste"
+   },
+   {
+    "k": "lt",
+    "a": 94.24000000000001,
+    "b": 98.74000000000001,
+    "text": "Objectif 2027 : 10 millions",
+    "sub": "Nouvelles lignes, dont New Delhi"
+   },
+   {
+    "k": "lt",
+    "a": 99.54,
+    "b": 105.46000000000001,
+    "text": "Constructeurs saturés",
+    "sub": "Les délais de livraison s'allongent"
+   },
+   {
+    "k": "lt",
+    "a": 105.96000000000001,
+    "b": 118.19,
+    "text": "Air Algérie entre à 50 % dans APCS",
+    "sub": "Filiale de Serport (APS, Radio algérienne)"
    }
   ]
  },
  "partB": {
-  "dur": 47.29,
+  "dur": 76.86,
   "shots": [
    {
     "t": 0,
-    "img": "a360",
-    "ay": 0.3
+    "img": "figb"
    },
    {
-    "t": 9.4,
-    "img": "af",
+    "t": 5.34,
+    "img": "uly",
     "blur": true
    },
    {
-    "t": 23.5,
-    "img": "a360",
-    "ay": 0.4,
+    "t": 9.12,
+    "img": "tax"
+   },
+   {
+    "t": 21.1,
+    "img": "uly"
+   },
+   {
+    "t": 30.74,
+    "img": "uly",
+    "blur": true
+   },
+   {
+    "t": 40.56,
+    "img": "figb",
     "z": "out"
    },
    {
-    "t": 27.5,
-    "img": "af",
+    "t": 49.78,
+    "img": "tun"
+   },
+   {
+    "t": 65.38,
+    "img": "kap"
+   },
+   {
+    "t": 72.04,
+    "img": "tun",
+    "blur": true
+   }
+  ],
+  "ovs": [
+   {
+    "k": "big",
+    "a": 0.2,
+    "b": 5.14,
+    "text": "BILLETS PLUS CHERS EN 2027",
+    "sub": "Pour les voyageurs vers l'Algérie",
+    "q": false
+   },
+   {
+    "k": "lt",
+    "a": 9.219999999999999,
+    "b": 20.8,
+    "text": "CDG Express : + 1,07 € par billet",
+    "sub": "À Paris-CDG, dès le 1er avril 2027"
+   },
+   {
+    "k": "lt",
+    "a": 21.1,
+    "b": 30.54,
+    "text": "Belgique : nouvelle taxe d'embarquement",
+    "sub": "Dès le 1er janvier 2027 (Ulysse, Actu.fr)"
+   },
+   {
+    "k": "stat",
+    "a": 30.74,
+    "b": 40.36,
+    "text": "BRUXELLES - ALGER",
+    "rows": [
+     "Taxe : 5 € → 7 €",
+     "Famille de 5 : + 10 €"
+    ],
+    "sub": "Sources : Visas & Voyages Algérie, Ulysse"
+   },
+   {
+    "k": "lt",
+    "a": 40.760000000000005,
+    "b": 49.480000000000004,
+    "text": "+ 13,6 % sur les billets",
+    "sub": "Départs de France, octobre (Le Figaro, DGAC)"
+   },
+   {
+    "k": "lt",
+    "a": 49.980000000000004,
+    "b": 65.08,
+    "text": "Tunisie : - 29 %",
+    "sub": "Touristes algériens et libyens (FI2T)"
+   },
+   {
+    "k": "lt",
+    "a": 65.58,
+    "b": 71.74000000000001,
+    "text": "Baisse depuis fin juillet",
+    "sub": "Allocation touristique de 750 € durcie"
+   },
+   {
+    "k": "big",
+    "a": 72.14,
+    "b": 76.66,
+    "text": "Allez-vous changer vos plans en 2027 ?",
+    "sub": "Dites-le en commentaire",
+    "q": false
+   }
+  ]
+ },
+ "partF": {
+  "dur": 70.09,
+  "shots": [
+   {
+    "t": 0,
+    "img": "vv",
+    "blur": true
+   },
+   {
+    "t": 4.32,
+    "img": "tax",
+    "blur": true
+   },
+   {
+    "t": 13.8,
+    "img": "figb",
+    "blur": true
+   },
+   {
+    "t": 24.04,
+    "img": "vv",
     "ay": 0.3
    },
    {
-    "t": 38.7,
+    "t": 31.04,
+    "img": "tax",
+    "blur": true
+   },
+   {
+    "t": 44.88,
+    "img": "fa",
+    "blur": true
+   },
+   {
+    "t": 52.1,
+    "img": "ne",
+    "blur": true
+   },
+   {
+    "t": 61.52,
+    "img": "apcs",
+    "blur": true
+   }
+  ],
+  "ovs": [
+   {
+    "k": "lt",
+    "a": 4.42,
+    "b": 13.5,
+    "text": "Sans visa jusqu'à fin 2027",
+    "sub": "Binationaux, document algérien même expiré"
+   },
+   {
+    "k": "big",
+    "a": 13.9,
+    "b": 23.84,
+    "text": "LE CONJOINT ÉTRANGER N'EST PAS CONCERNÉ",
+    "sub": "Visa obligatoire (consulat d'Algérie à Paris)",
+    "q": false
+   },
+   {
+    "k": "lt",
+    "a": 24.14,
+    "b": 30.74,
+    "text": "14 jours de traitement à Paris",
+    "sub": "Dossier du 22/12 : prêt vers le 5 janvier"
+   },
+   {
+    "k": "stat",
+    "a": 31.04,
+    "b": 44.68,
+    "text": "VISA FAMILIAL : LES PIÈCES",
+    "rows": [
+     "Formulaire en 2 exemplaires",
+     "Passeport valable 6 mois",
+     "Assurance 30 000 € minimum",
+     "Acte de mariage ou livret"
+    ],
+    "sub": "Source : Mediaterranee, consulats d'Algérie"
+   },
+   {
+    "k": "lt",
+    "a": 45.080000000000005,
+    "b": 51.800000000000004,
+    "text": "Hyundai : une usine en Algérie en 2027",
+    "sub": "Sources : Bladi, Algérie360"
+   },
+   {
+    "k": "stat",
+    "a": 52.1,
+    "b": 61.32,
+    "text": "LE PROJET HYUNDAI",
+    "rows": [
+     "400 millions de dollars",
+     "Sidi Khettab, Relizane",
+     "50 000 véhicules par an"
+    ],
+    "sub": "Selon Algérie Eco"
+   },
+   {
+    "k": "lt",
+    "a": 61.720000000000006,
+    "b": 69.79,
+    "text": "Farid Kourtel reçoit Hyundai",
+    "sub": "Préparation du passage à la production"
+   }
+  ]
+ },
+ "partC": {
+  "dur": 58.82,
+  "shots": [
+   {
+    "t": 0,
+    "img": "maps"
+   },
+   {
+    "t": 15.68,
+    "img": "tsah"
+   },
+   {
+    "t": 24.9,
+    "img": "tsah",
+    "z": "out",
+    "ay": 0.6
+   },
+   {
+    "t": 37.22,
+    "img": "tsah",
+    "blur": true
+   },
+   {
+    "t": 49.14,
+    "img": "maps",
+    "z": "out"
+   }
+  ],
+  "ovs": [
+   {
+    "k": "lt",
+    "a": 0.2,
+    "b": 15.379999999999999,
+    "text": "6 ex-otages chinois remis à la Chine",
+    "sub": "Mercredi à Alger (TSA, Mediaterranee)"
+   },
+   {
+    "k": "lt",
+    "a": 15.879999999999999,
+    "b": 24.599999999999998,
+    "text": "Récupérés le 20 décembre",
+    "sub": "Opération de renseignement de l'armée"
+   },
+   {
+    "k": "lt",
+    "a": 25.099999999999998,
+    "b": 37.019999999999996,
+    "text": "Cérémonie au ministère des Affaires étrangères",
+    "sub": "Lounès Magramane et l'ambassadeur Dong Guangli"
+   },
+   {
+    "k": "big",
+    "a": 37.32,
+    "b": 43.46,
+    "text": "« les efforts continus déployés par les plus hautes institutions de l'État algérien »",
+    "sub": "Lounès Magramane (TSA)",
+    "q": true
+   },
+   {
+    "k": "big",
+    "a": 43.660000000000004,
+    "b": 48.94,
+    "text": "PAS DE RANÇON",
+    "sub": "L'Algérie refuse de payer les groupes terroristes",
+    "q": false
+   },
+   {
+    "k": "lt",
+    "a": 49.34,
+    "b": 58.52,
+    "text": "Lieu et déroulé non précisés",
+    "sub": "Médias chinois saluent l'armée (APS)"
+   }
+  ]
+ },
+ "partD": {
+  "dur": 66.22,
+  "shots": [
+   {
+    "t": 0,
+    "img": "apcs",
+    "blur": true
+   },
+   {
+    "t": 13.44,
+    "img": "tsah",
+    "blur": true
+   },
+   {
+    "t": 23.8,
+    "img": "apcs",
+    "blur": true
+   },
+   {
+    "t": 30.9,
+    "img": "mapw"
+   },
+   {
+    "t": 43.06,
+    "img": "mapw",
+    "blur": true
+   },
+   {
+    "t": 50.96,
+    "img": "fa"
+   },
+   {
+    "t": 62.54,
+    "img": "a360",
+    "blur": true
+   }
+  ],
+  "ovs": [
+   {
+    "k": "lt",
+    "a": 0.2,
+    "b": 13.139999999999999,
+    "text": "Attaf rencontre Lavrov à Moscou",
+    "sub": "7e Forum arabo-russe (APS, El Moudjahid)"
+   },
+   {
+    "k": "big",
+    "a": 13.94,
+    "b": 18.54,
+    "text": "« les deux parties ont salué la profondeur des liens historiques unissant les deux pays amis »",
+    "sub": "Communiqué du ministère (El Moudjahid)",
+    "q": true
+   },
+   {
+    "k": "lt",
+    "a": 18.84,
+    "b": 23.5,
+    "text": "Palestine, Moyen-Orient, Sahel",
+    "sub": "Et la question du Sahara occidental"
+   },
+   {
+    "k": "big",
+    "a": 23.900000000000002,
+    "b": 30.599999999999998,
+    "text": "2027 : 65 ANS",
+    "sub": "De relations diplomatiques Algérie-Russie",
+    "q": false
+   },
+   {
+    "k": "lt",
+    "a": 31.2,
+    "b": 42.760000000000005,
+    "text": "Plus de 10 quintaux de kif",
+    "sub": "Frontière avec le Maroc, du 16 au 22/12 (APS)"
+   },
+   {
+    "k": "stat",
+    "a": 43.06,
+    "b": 50.76,
+    "text": "KIF SAISI (BILANS ANP)",
+    "rows": [
+     "Début décembre : ~7 qx",
+     "Bilan du 16/12 : + de 2 qx",
+     "16 au 22/12 : + de 10 qx"
+    ],
+    "sub": "Sources : APS, El Moudjahid, Express DZ"
+   },
+   {
+    "k": "stat",
+    "a": 51.160000000000004,
+    "b": 62.24,
+    "text": "ASSURANCES 2026",
+    "rows": [
+     "+ 2,7 %",
+     "+ de 211 milliards DA"
+    ],
+    "sub": "Sources : APS, Radio algérienne"
+   },
+   {
+    "k": "big",
+    "a": 62.64,
+    "b": 66.02,
+    "text": "ON Y ARRIVE",
+    "sub": "L'offre de la FAF à l'entraîneur de Mbappé",
+    "q": false
+   }
+  ]
+ },
+ "partE": {
+  "dur": 94.93,
+  "shots": [
+   {
+    "t": 0,
+    "img": "af",
+    "blur": true
+   },
+   {
+    "t": 13.42,
+    "img": "a360"
+   },
+   {
+    "t": 18.74,
+    "img": "af"
+   },
+   {
+    "t": 29.36,
     "img": "a360",
     "blur": true
    },
    {
-    "t": 43.8,
+    "t": 41.94,
+    "img": "af",
+    "blur": true
+   },
+   {
+    "t": 51.66,
+    "img": "a360",
+    "ay": 0.3,
+    "z": "out"
+   },
+   {
+    "t": 60.12,
+    "img": "af",
+    "z": "out"
+   },
+   {
+    "t": 64.46,
+    "img": "a360",
+    "blur": true
+   },
+   {
+    "t": 72.8,
+    "img": "af",
+    "blur": true
+   },
+   {
+    "t": 85.12,
+    "img": "a360",
+    "blur": true
+   },
+   {
+    "t": 90.48,
     "img": "vv",
     "blur": true
    }
@@ -155,55 +627,83 @@
    {
     "k": "lt",
     "a": 0.2,
-    "b": 9.3,
-    "text": "Leonardo Jardim, piste de la FAF",
-    "sub": "Ex-entraîneur de Monaco, qui a lancé Mbappé"
+    "b": 13.12,
+    "text": "Martínez sélectionneur des États-Unis",
+    "sub": "Officiel depuis le 21/12 (U.S. Soccer, ESPN)"
+   },
+   {
+    "k": "lt",
+    "a": 13.62,
+    "b": 18.439999999999998,
+    "text": "Leonardo Jardim, nouvelle piste de la FAF",
+    "sub": "Selon la presse"
+   },
+   {
+    "k": "lt",
+    "a": 18.939999999999998,
+    "b": 29.06,
+    "text": "Champion de France avec Monaco",
+    "sub": "Il a lancé Kylian Mbappé"
    },
    {
     "k": "stat",
-    "a": 9.5,
-    "b": 23.4,
+    "a": 29.46,
+    "b": 51.16,
     "text": "L'OFFRE, SELON EL KHABAR",
     "rows": [
      "200 000 € par mois",
-     "Contrat jusqu'en 2030",
-     "Pas obligé de vivre en Algérie"
+     "2,4 millions € par an",
+     "Contrat jusqu'en 2030"
     ],
     "sub": "Repris par Afrik-Foot et Algérie360"
    },
    {
     "k": "lt",
-    "a": 23.6,
-    "b": 27.4,
-    "text": "Objectif : le Mondial 2030",
-    "sub": "Qualifier les Verts"
+    "a": 51.36,
+    "b": 59.82,
+    "text": "Pas obligé de vivre en Algérie",
+    "sub": "Il rejoindrait les Verts pour stages et matchs"
    },
    {
     "k": "lt",
-    "a": 27.7,
-    "b": 35.7,
+    "a": 60.22,
+    "b": 64.16,
+    "text": "Objectif : le Mondial 2030",
+    "sub": "Qualifier l'Algérie"
+   },
+   {
+    "k": "lt",
+    "a": 64.66,
+    "b": 72.5,
     "text": "Un grain de sable venu du Brésil",
     "sub": "Selon le média qatari Winwin"
    },
    {
     "k": "lt",
-    "a": 35.9,
-    "b": 38.6,
+    "a": 72.89999999999999,
+    "b": 81.53999999999999,
+    "text": "Hemdani sous pression",
+    "sub": "Après Togo 3-0 Algérie, le 17 novembre"
+   },
+   {
+    "k": "lt",
+    "a": 81.74,
+    "b": 84.52000000000001,
     "text": "Rien d'officiel côté FAF",
     "sub": "Les discussions continuent"
    },
    {
     "k": "big",
-    "a": 38.8,
-    "b": 43.7,
+    "a": 85.12,
+    "b": 90.28,
     "text": "Jardim, le bon choix pour les Verts ?",
     "sub": "Écrivez-le en commentaire",
     "q": false
    },
    {
     "k": "end",
-    "a": 43.9,
-    "b": 47.29
+    "a": 90.58,
+    "b": 94.93
    }
   ]
  }
