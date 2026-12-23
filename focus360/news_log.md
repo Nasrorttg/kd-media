@@ -11,3 +11,5 @@ Publishing: PUT '/videos?part=snippet,status' with status.publishAt right after 
 - EP40 21/12 Oued Mouilah ONU + drogue + bus MCA + anticancéreux. Weekday: proxy quota already exhausted at 15:41 (403 quotaExceeded), so publishAt PUT impossible; MULTIPART has no publishAt param.
 - EP40 AYTQ1U4krWw 21/12 Oued Mouilah ONU (Tony scheduled it, public)
 - EP41 22/12 binationaux sans visa 2027 + otages chinois + Chikhi
+- EP41 fOyZxGrY5s4 22/12 binationaux visa 2027
+- EP42 23/12 FIRST with teaser/open-loop format (Air Algérie 56 avions first, Jardim offer kept for the end). Tony schedules publish himself today.

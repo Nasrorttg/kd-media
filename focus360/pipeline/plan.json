@@ -1,48 +1,48 @@
 {
  "partA": {
-  "dur": 48.37,
+  "dur": 54.66,
   "fadein": true,
   "shots": [
    {
     "t": 0,
-    "img": "vn",
+    "img": "tsa",
     "ay": 0.5
    },
    {
-    "t": 8.3,
-    "img": "trt",
+    "t": 8.1,
+    "img": "a360",
+    "ay": 0.3,
     "blur": true
    },
    {
-    "t": 11.4,
-    "img": "reu",
-    "ay": 0.3
-   },
-   {
-    "t": 18.6,
-    "img": "vn",
+    "t": 15.4,
+    "img": "vv",
     "blur": true
    },
    {
-    "t": 28.0,
-    "img": "vn",
+    "t": 18.3,
+    "img": "vv",
+    "ay": 0.5
+   },
+   {
+    "t": 29.4,
+    "img": "tsa",
     "ay": 0.5,
     "z": "out"
    },
    {
-    "t": 32.2,
-    "img": "trt",
-    "ay": 0.3
+    "t": 34.2,
+    "img": "vv",
+    "blur": true
    },
    {
-    "t": 39.0,
-    "img": "trt",
-    "ay": 0.5,
-    "z": "out"
+    "t": 44.9,
+    "img": "tsa",
+    "blur": true
    },
    {
-    "t": 43.3,
-    "img": "vn",
+    "t": 51.4,
+    "img": "af",
     "blur": true
    }
   ],
@@ -50,218 +50,160 @@
    {
     "k": "big",
     "a": 0.2,
-    "b": 8.2,
-    "text": "SANS VISA JUSQU'À FIN 2027",
-    "sub": "Pour les binationaux au passeport algérien expiré",
+    "b": 8.0,
+    "text": "56 AVIONS",
+    "sub": "La plus grosse commande de l'histoire d'Air Algérie",
     "q": false
    },
    {
     "k": "big",
-    "a": 8.4,
-    "b": 11.3,
-    "text": "LE JOURNAL DU 22 DÉCEMBRE",
+    "a": 8.2,
+    "b": 15.3,
+    "text": "À LA FIN DE CE JOURNAL",
+    "sub": "L'offre de la FAF à l'entraîneur qui a lancé Mbappé",
+    "q": false
+   },
+   {
+    "k": "big",
+    "a": 15.5,
+    "b": 18.2,
+    "text": "LE JOURNAL DU 23 DÉCEMBRE",
     "sub": "Focus 360",
     "q": false
    },
    {
     "k": "lt",
-    "a": 11.6,
-    "b": 18.5,
-    "text": "Annonce du ministère des Affaires étrangères",
-    "sub": "21 décembre (APS, VisasNews)"
+    "a": 18.5,
+    "b": 29.3,
+    "text": "Appel d'offres début janvier 2027",
+    "sub": "PDG Hamza Benhamouda (TSA, Nouvel Économiste)"
+   },
+   {
+    "k": "lt",
+    "a": 29.5,
+    "b": 34.1,
+    "text": "Livraisons jusqu'en 2035",
+    "sub": "Montant non dévoilé"
    },
    {
     "k": "stat",
-    "a": 18.8,
-    "b": 27.9,
-    "text": "LES 2 DOCUMENTS",
+    "a": 34.3,
+    "b": 44.8,
+    "text": "AIR ALGÉRIE EN CHIFFRES",
     "rows": [
-     "Passeport étranger valide",
-     "Passeport ou CNIBE algérien",
-     "Même périmé"
+     "83 avions",
+     "13 reçus en 2026",
+     "9,2 millions de passagers",
+     "Objectif 2027 : 10 millions"
     ],
-    "sub": "Source : MAE via APS, VisasNews"
-   },
-   {
-    "k": "lt",
-    "a": 28.2,
-    "b": 32.1,
-    "text": "Mêmes documents à l'entrée et à la sortie",
-    "sub": "Condition fixée par les autorités"
-   },
-   {
-    "k": "lt",
-    "a": 32.4,
-    "b": 38.9,
-    "text": "Enfants de 15 ans ou moins concernés",
-    "sub": "Avec livret de famille ou acte de naissance"
-   },
-   {
-    "k": "lt",
-    "a": 39.1,
-    "b": 43.2,
-    "text": "Mesure en place depuis mai 2024",
-    "sub": "Déjà prolongée plusieurs fois"
+    "sub": "Sources : TSA, Visas & Voyages Algérie"
    },
    {
     "k": "big",
-    "a": 43.4,
-    "b": 48.2,
-    "text": "Allez-vous rentrer au pays en 2027 ?",
+    "a": 45.0,
+    "b": 51.3,
+    "text": "Prix plus bas ou plus de lignes ?",
     "sub": "Dites-le en commentaire",
+    "q": false
+   },
+   {
+    "k": "big",
+    "a": 51.5,
+    "b": 54.5,
+    "text": "ON Y ARRIVE",
+    "sub": "L'offre faite à l'entraîneur de Mbappé",
     "q": false
    }
   ]
  },
  "partB": {
-  "dur": 32.58,
+  "dur": 47.29,
   "shots": [
    {
     "t": 0,
-    "img": "map",
-    "ay": 0.5
-   },
-   {
-    "t": 10.2,
-    "img": "reu",
-    "ay": 0.3,
-    "z": "out"
-   },
-   {
-    "t": 17.0,
-    "img": "reu",
-    "blur": true
-   },
-   {
-    "t": 20.8,
-    "img": "trt",
+    "img": "a360",
     "ay": 0.3
    },
    {
-    "t": 28.4,
-    "img": "map",
-    "ay": 0.5,
+    "t": 9.4,
+    "img": "af",
+    "blur": true
+   },
+   {
+    "t": 23.5,
+    "img": "a360",
+    "ay": 0.4,
     "z": "out"
+   },
+   {
+    "t": 27.5,
+    "img": "af",
+    "ay": 0.3
+   },
+   {
+    "t": 38.7,
+    "img": "a360",
+    "blur": true
+   },
+   {
+    "t": 43.8,
+    "img": "vv",
+    "blur": true
    }
   ],
   "ovs": [
    {
     "k": "lt",
     "a": 0.2,
-    "b": 10.1,
-    "text": "6 otages chinois récupérés",
-    "sub": "Enlevés au Mali, détenus plus d'un an"
-   },
-   {
-    "k": "lt",
-    "a": 10.4,
-    "b": 16.9,
-    "text": "Opération de l'armée algérienne",
-    "sub": "Selon le ministère de la Défense (Reuters)"
+    "b": 9.3,
+    "text": "Leonardo Jardim, piste de la FAF",
+    "sub": "Ex-entraîneur de Monaco, qui a lancé Mbappé"
    },
    {
     "k": "stat",
-    "a": 17.1,
-    "b": 20.7,
-    "text": "LES OTAGES",
+    "a": 9.5,
+    "b": 23.4,
+    "text": "L'OFFRE, SELON EL KHABAR",
     "rows": [
-     "6 ressortissants chinois",
-     "Soignés, en bonne santé"
+     "200 000 € par mois",
+     "Contrat jusqu'en 2030",
+     "Pas obligé de vivre en Algérie"
     ],
-    "sub": "Source : MDN via Reuters"
+    "sub": "Repris par Afrik-Foot et Algérie360"
    },
    {
     "k": "lt",
-    "a": 21.0,
-    "b": 28.3,
-    "text": "Ahmed Attaf informe l'ambassadeur de Chine",
-    "sub": "Pékin remercie l'Algérie (TRT)"
+    "a": 23.6,
+    "b": 27.4,
+    "text": "Objectif : le Mondial 2030",
+    "sub": "Qualifier les Verts"
    },
    {
     "k": "lt",
-    "a": 28.5,
-    "b": 32.4,
-    "text": "Lieu et déroulé non précisés",
-    "sub": "Aucun détail officiel"
-   }
-  ]
- },
- "partC": {
-  "dur": 37.51,
-  "shots": [
-   {
-    "t": 0,
-    "img": "apa",
-    "ay": 0.3
-   },
-   {
-    "t": 12.9,
-    "img": "apa",
-    "blur": true
-   },
-   {
-    "t": 20.2,
-    "img": "apa",
-    "ay": 0.6,
-    "z": "out"
-   },
-   {
-    "t": 28.4,
-    "img": "reu",
-    "blur": true
-   },
-   {
-    "t": 33.9,
-    "img": "trt",
-    "blur": true
-   }
-  ],
-  "ovs": [
-   {
-    "k": "lt",
-    "a": 2.0,
-    "b": 12.8,
-    "text": "Kamel Chikhi condamné à perpétuité",
-    "sub": "Tribunal de Dar El Beïda, 21 décembre"
-   },
-   {
-    "k": "stat",
-    "a": 13.0,
-    "b": 20.1,
-    "text": "L'AFFAIRE",
-    "rows": [
-     "Environ 700 kg de cocaïne",
-     "Port d'Oran, mai 2018",
-     "Cachés dans de la viande"
-    ],
-    "sub": "Sources : APA, Le Figaro"
+    "a": 27.7,
+    "b": 35.7,
+    "text": "Un grain de sable venu du Brésil",
+    "sub": "Selon le média qatari Winwin"
    },
    {
     "k": "lt",
-    "a": 20.3,
-    "b": 25.9,
-    "text": "Un complice, même peine",
-    "sub": "Deux frères condamnés à 20 ans chacun"
-   },
-   {
-    "k": "lt",
-    "a": 26.0,
-    "b": 28.3,
-    "text": "Biens confisqués",
-    "sub": "Sur ordre du tribunal (APA, El Khabar)"
+    "a": 35.9,
+    "b": 38.6,
+    "text": "Rien d'officiel côté FAF",
+    "sub": "Les discussions continuent"
    },
    {
     "k": "big",
-    "a": 28.5,
-    "b": 33.8,
-    "text": "Cette condamnation ferme-t-elle le dossier ?",
+    "a": 38.8,
+    "b": 43.7,
+    "text": "Jardim, le bon choix pour les Verts ?",
     "sub": "Écrivez-le en commentaire",
     "q": false
    },
    {
     "k": "end",
-    "a": 34.0,
-    "b": 37.51
+    "a": 43.9,
+    "b": 47.29
    }
   ]
  }
