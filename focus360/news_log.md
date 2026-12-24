@@ -14,3 +14,5 @@ Publishing: PUT '/videos?part=snippet,status' with status.publishAt right after 
 - EP41 fOyZxGrY5s4 22/12 binationaux visa 2027
 - EP42 23/12 FIRST with teaser/open-loop format (Air Algérie 56 avions first, Jardim offer kept for the end). Tony schedules publish himself today.
 - EP42L 23/12 LONG version (8 min, 6 TTS blocks, buildplan.py with word cues) on Tony's request; replaces short EP42.
+- EP42L EzvWS8kCx08 23/12 long version uploaded PRIVATE via vidIQ (Focus 360 now the only vidIQ-connected channel; Karma & Drama removed). Tony schedules it.
+- EP43 24/12 Tebboune Parlement 28/12 + partis CIC + LF2027 53% hausses, intempéries, consulats/GNV, Retailleau/CNews, Maghreb, teaser Gouiri club des six + banc des Verts (9:48). vidIQ draft postId 0fdcc4d4-6697-49fe-8f78-4658176ec02d (publishAt 19:00 Paris) waiting for Tony's OK. Gemini TTS repeated the last sentence of partA: always check block endings in words.json.
