@@ -22,3 +22,8 @@ Publishing: PUT '/videos?part=snippet,status' with status.publishAt right after 
 - EP45 26/12 Chengriha à Niamey (lead), Edison/Tunisie gaz, Tosyalı/or, carte 10 ans/Athènes/Beaugé, derby USMA 2-0 MCA, teaser Jardim contrat + Ounas (9:55). vidIQ draft 4b3782d7-aabd-4a06-8f75-7eec248b84b2 rev fa94cbac, publishAt 12:00, waiting Tony's OK. NOTE: Tony expects drafts to be uploaded (asked 25/12 'pas en privé ? upload now').
 - GF01 26/12 GRAND FORMAT n°1 (new weekly series, Tony's idea from channel ملفات وأسرار): Gara Djebilet, 'Pourquoi l'Algérie a construit 950 km de rails en plein Sahara ?' (7:56), folder focus360/gf01, scripts in /home/claude/news47 (mapgen.py for route maps). vidIQ draft 6875954c-8057-4692-97fa-3a1523152c22 rev 00ffd86f private, waiting Tony's OK. Avoid the L'Algérie Aujourd'hui train 'illustration' (looks like Etihad Rail).
 - EP45 RS_FfFl2bkQ published public 26/12 15:20. GF01 nYPlISb_8qo uploaded 26/12, publishAt 27/12 18:00 requested (Tony: one today, the other tomorrow); Tony to confirm schedule in Studio.
+
+## EP46 — 27/12/2026 (dimanche) — folder news48, kd-media/focus360/ep46
+- Titre : Soldats algériens au Niger : Chanegriha à Kafra, à 85 km de la frontière (10:09, 7 blocs A B G C D E F)
+- Sujets : ANP à Kafra (citation « bouclier » vérifiée LNT), médiation Niger-Tchad, Menfi, Orbis/IISS, dialogue national + discours lundi, Air Algérie 7 287 €, visa Nantes, blé 8,5 Mt, levure Aïn Oussera, FPA 803, Dakar, gaz en dinars, CRB 2-1 Akbou, Jardim (non officiel), handball Grèce, Ania Timsit ; teaser : soldats russes de Souk Ahras (TSA)
+- vidIQ uploadId b8164b56-173d-4292-8c23-1b15519dc1bc, postId 0f5d18d6-f134-468a-9315-66e73a54f31c rev 26098b31, publishAt 27/12 12:00 Paris — en attente OK Tony
