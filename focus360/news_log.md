@@ -27,3 +27,7 @@ Publishing: PUT '/videos?part=snippet,status' with status.publishAt right after 
 - Titre : Soldats algériens au Niger : Chanegriha à Kafra, à 85 km de la frontière (10:09, 7 blocs A B G C D E F)
 - Sujets : ANP à Kafra (citation « bouclier » vérifiée LNT), médiation Niger-Tchad, Menfi, Orbis/IISS, dialogue national + discours lundi, Air Algérie 7 287 €, visa Nantes, blé 8,5 Mt, levure Aïn Oussera, FPA 803, Dakar, gaz en dinars, CRB 2-1 Akbou, Jardim (non officiel), handball Grèce, Ania Timsit ; teaser : soldats russes de Souk Ahras (TSA)
 - vidIQ uploadId b8164b56-173d-4292-8c23-1b15519dc1bc, postId 0f5d18d6-f134-468a-9315-66e73a54f31c rev 26098b31, publishAt 27/12 12:00 Paris — en attente OK Tony
+
+## 28/12 — NOUVEAU FORMAT (Tony)
+- À partir du 29/12 : chaque jour un MOJEZ court « L'essentiel » (4-6 min) publié 13:00 Paris + un GRAND FORMAT (8-12 min) publié 19:00 Paris.
+- Sujets des Grands formats : lire focus360/gf_topics.md (analyse de ملفات وأسرار) et prendre le prochain sujet non fait.
