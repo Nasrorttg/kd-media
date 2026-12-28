@@ -31,3 +31,10 @@ Publishing: PUT '/videos?part=snippet,status' with status.publishAt right after 
 ## 28/12 — NOUVEAU FORMAT (Tony)
 - À partir du 29/12 : chaque jour un MOJEZ court « L'essentiel » (4-6 min) publié 13:00 Paris + un GRAND FORMAT (8-12 min) publié 19:00 Paris.
 - Sujets des Grands formats : lire focus360/gf_topics.md (analyse de ملفات وأسرار) et prendre le prochain sujet non fait.
+
+## EP47 — 28/12/2026 — folder news49, kd-media/focus360/ep47
+- Titre : « Alger est une ville pour les Algériens » : ce qu'une Britannique a vu en Algérie (8:28, blocs A C D E F G)
+- Le discours de Tebboune devant le Parlement (commencé 14:49) n'avait encore aucun contenu publié à 17:15 : intro qui annonce une vidéo complète. À FAIRE le 29/12 : vidéo « grosse actu » sur le discours (APS, El Watan, TSA).
+- Sujets : Tchad-Niger « Déclaration d'Alger » + TSGP, Caroit et l'accord de 1968, FMI 4e économie, Air Algérie 56 avions, ligne minière Est, CERIST IA, Verts bilan 2026, Jardim, Chiakha ; teaser : Yvonne Ridley
+- vidIQ uploadId c41b190c-c525-4419-b9c9-56c861526ae1, postId 8d897406-1a4f-49c7-8288-98b7adc5d270 rev c8780f9f, publishAt 19:00 Paris, en attente OK Tony
+- EP46 (postId 0f5d18d6…) toujours en brouillon, non publié.
