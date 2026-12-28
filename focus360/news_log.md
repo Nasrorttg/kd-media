@@ -42,5 +42,5 @@ Publishing: PUT '/videos?part=snippet,status' with status.publishAt right after 
 ## EP48 — 28/12/2026 (soir) — vidéo spéciale discours Tebboune — folder news50, kd-media/focus360/ep48
 - Titre : Enlèvement déjoué au Niger, MUJAO, Émirats : les révélations de Tebboune (6:00, 4 blocs)
 - Fait à la demande de Tony : enlèvement de cadres Sonatrach déjoué à Kafra, « pas de nouveau Tiguentourine », MUJAO (Gao 2012, Tahar Touati), Émirats et mercenaires, Nigeria/TSGP, prêt à étendre le déploiement au Niger, « mentalité coloniale ».
-- vidIQ uploadId 0415f8d8-2f08-44da-9808-e3e880a8ff1a, postId df3ba9fd-ea02-4975-bbd9-182169c6b2d2 rev 7e5bc63a, publishAt 21:00 Paris, en attente OK Tony
+- vidIQ uploadId 0415f8d8-2f08-44da-9808-e3e880a8ff1a, postId df3ba9fd-ea02-4975-bbd9-182169c6b2d2 rev 7e5bc63a, publishAt 21:00 Paris, publié via vidIQ : uia7NG4dwUg
 - Donc le 29/12 : PAS besoin d'une autre vidéo sur le discours (sauf volet économique si gros chiffres) → faire le reportage GF02 (gf_topics.md).
