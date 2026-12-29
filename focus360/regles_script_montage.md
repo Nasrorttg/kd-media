@@ -1,0 +1,20 @@
+# Focus 360 : règles script + montage (Tony, 29/12/2026) — À LIRE AVANT CHAQUE VIDÉO
+
+Constat de Tony : les vues ont augmenté depuis qu'on soigne le script. Priorité : script, puis sujets (suivre la chaîne ملفات وأسرار, voir gf_topics.md), puis montage.
+
+## Script (rétention)
+1. Les 8 premières secondes décident : ouvrir sur un chiffre précis, une contradiction ou une image-problème, en « vous ». Jamais « Bienvenue » en premier.
+2. Avant 30 s : dire la réponse « évidente » puis promettre autre chose (« ce n'est pas ce que vous croyez ») + annoncer le payoff de la fin (boucle ouverte).
+3. Premier « pattern interrupt » vers 25-35 s (là où les gens décrochent le plus) : question directe au spectateur, changement de rythme, carte animée.
+4. Chaque partie ferme une boucle et en ouvre une autre. Transitions en « mais / donc / sauf que », jamais « et puis ».
+5. Un élément humain toutes les ~90 s : une personne nommée, une citation courte vérifiée, un lieu concret.
+6. Relancer l'attention toutes les 30-60 s (nouvelle info, chiffre, question, changement visuel).
+7. Phrases courtes, chiffres précis, rien qui « explique » sans faire avancer l'histoire. Explications simples (pas d'énumérations).
+8. Fin : livrer clairement le payoff promis, une seule question en commentaire, une seule fin « Abonnez-vous à Focus 360 ».
+
+## Montage
+1. FLOU : seulement quand un grand texte (carte big / stat / timeline) est posé sur une image. Jamais pour un simple bandeau (lower third), jamais 2 plans flous d'affilée. Les photos doivent rester visibles. (render_gf.py : flou adouci 12 px, luminosité 0,68.)
+2. CARTES ANIMÉES : utiliser pipeline/mapgen_anim.py (carte sans tracé + imgs/route_<nom>.json) et dans le plan {"img":"<carte>","route":"<carte>","focus":[x*1.25,y*1.25 de la destination]} : le tracé se dessine, les villes pulsent, la caméra glisse vers la destination.
+3. Varier les mouvements : z "in", "out", "pl"/"pr" (panoramique) ; aucun plan > 7 s ; fondu enchaîné 0,3 s entre plans (intégré dans render_gf.py).
+4. Chaque nouvelle partie commence par un changement visuel fort (carte, stat, photo nouvelle).
+5. AUDIO : après l'ASR final, TOUJOURS lancer pipeline/debuzz.py words.json partA partB ... (supprime le grésillement « talkie-walkie » de Gemini après le dernier mot et dans les pauses), puis vérifier la fin de chaque bloc.
