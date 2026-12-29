@@ -54,5 +54,5 @@ Publishing: PUT '/videos?part=snippet,status' with status.publishAt right after 
 ## GF02 — Pourquoi une compagnie française a fait réparer son avion à Alger ? (6:53) — folder news51, kd-media/focus360/gf02
 - ASL Airlines France (737-700, 14 jours, déc. 2022, AeroWeb/Air Journal/Ennahar), ASL 2025 (Journal de l'Aviation), ATR client de lancement 2024, ENAC 30 cadres, SNTMA, base 500 M$ et 30-35 % de capacité (El Moudjahid 2022), AH Technic 7/12/2026 (TSA, El Watan), flotte 67 → ~100, appel d'offres août 2026 (TSA), Ethiopian (Simple Flying). Teaser : 30-35 %.
 - Gemini a halluciné la fin du bloc A (EASA, « main-d'œuvre bon marché », « 3 % ») : coupé. TOUJOURS vérifier l'ASR de chaque bloc.
-- vidIQ uploadId d5ae8bd1-f0e9-4a87-ba56-9615fe540657, postId 885ffa1c-b89f-47ec-bfe5-ad529a7e400e rev e454b735, publishAt 19:00 Paris, en attente OK Tony.
+- vidIQ uploadId d5ae8bd1-f0e9-4a87-ba56-9615fe540657, postId 885ffa1c… publié via vidIQ : 1o8WVHAjGSQ (publishAt 19:00 Paris).
 - gf_topics.md : n°1 fait. Prochain : tunnel de Jijel.
