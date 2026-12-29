@@ -10,7 +10,7 @@ Leçons (82 vidéos, top = 572k vues) :
 Règle : même type de sujets, mais NOTRE scénario, nos sources, nos visuels, angle pour un public francophone (France, diaspora). Ne jamais copier titres, textes ou images.
 
 Ordre proposé (vérifier les faits avec 3+ sources avant) :
-1. GF02 : Pourquoi une compagnie française fait réparer ses avions en Algérie ? (angle France très fort)
+1. [FAIT 29/12 GF02] Pourquoi une compagnie française fait réparer ses avions en Algérie ? (angle France très fort)
 2. Pourquoi l'Algérie perce un tunnel géant dans les montagnes de Jijel ? (pénétrante Jijel - El Eulma)
 3. Que construit l'Algérie sous Alger ? (métro, tunnels, trémies)
 4. Pourquoi l'Algérie construit un aéroport à 1 000 km d'Alger ? (Béni Abbès / Sud-Ouest)

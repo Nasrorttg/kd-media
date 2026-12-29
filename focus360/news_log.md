@@ -49,3 +49,10 @@ Publishing: PUT '/videos?part=snippet,status' with status.publishAt right after 
 - RÈGLE TONY (28/12) : sur les déclarations officielles algériennes, ne pas être « neutre » : présenter les déclarations du président et les infos officielles (APS, presse algérienne) comme ligne du journal, sans relayer les contre-discours étrangers ; ne jamais lui faire dire ce qu'il n'a pas dit (ex. il n'a pas nommé le Maroc).
 - EP48 v3 (6:20) : bloc MUJAO raccourci à la demande de Tony (« explication simple + l'affaire des diplomates de Gao », sans la liste des attentats). uploadId 2f66b7d2-da37-4e46-87dc-dd94b7c7cbfa, même postId 37a1612b…, nouvelle rev c8e38120, publishAt prévu 29/12 12:00 Paris, en attente OK Tony. Fichiers : /home/claude/news50 (vo_v2 = version précédente).
 - RÈGLE TONY : quand on explique un groupe armé, rester simple, ne pas énumérer toutes ses opérations ; garder l'événement qui touche l'Algérie.
+
+## 29/12/2026 — DÉCISION : REPORTAGE (le discours de Tebboune a déjà sa vidéo EP48 v3, en attente OK pour 12:00)
+## GF02 — Pourquoi une compagnie française a fait réparer son avion à Alger ? (6:53) — folder news51, kd-media/focus360/gf02
+- ASL Airlines France (737-700, 14 jours, déc. 2022, AeroWeb/Air Journal/Ennahar), ASL 2025 (Journal de l'Aviation), ATR client de lancement 2024, ENAC 30 cadres, SNTMA, base 500 M$ et 30-35 % de capacité (El Moudjahid 2022), AH Technic 7/12/2026 (TSA, El Watan), flotte 67 → ~100, appel d'offres août 2026 (TSA), Ethiopian (Simple Flying). Teaser : 30-35 %.
+- Gemini a halluciné la fin du bloc A (EASA, « main-d'œuvre bon marché », « 3 % ») : coupé. TOUJOURS vérifier l'ASR de chaque bloc.
+- vidIQ uploadId d5ae8bd1-f0e9-4a87-ba56-9615fe540657, postId 885ffa1c-b89f-47ec-bfe5-ad529a7e400e rev e454b735, publishAt 19:00 Paris, en attente OK Tony.
+- gf_topics.md : n°1 fait. Prochain : tunnel de Jijel.
