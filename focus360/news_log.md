@@ -62,3 +62,5 @@ Publishing: PUT '/videos?part=snippet,status' with status.publishAt right after 
 - Commentaires : 15 réponses courtes postées (Composio POST /comments), trolls et attaques politiques ignorés.
 ## GF03 — Pourquoi l'Algérie perce les montagnes de Jijel pour une autoroute de 110 km ? — folder news52, kd-media/focus360/gf03
 - Sources : El Watan (août 2025), El Moudjahid (janv. et oct. 2025), Radio Algérie (janv. 2025), Horizons (fév. 2025, avril 2026, déc. 2026), El Massa (juin 2021, tunnel 1 850 m), Echorouk, APS (12/11/2026 68 %, 14/01/2026 30 km prévus), Sarih (quais Algérie 1-4), Dzair Tube (Bulk Prudence), AQS/El Watan (545 000 t), Radio Algérie (Sayoud, extension 26 Mt).
+- GF03 (6:50, blocs A-F) : uploadId 04021c69-9453-4611-a299-f98531242a71, postId cdc44f21-04d0-43c7-9500-085023aa9737 rev 5d4d7ffd, publishAt 30/12 18:00 Alger, en attente OK Tony. Commit bfa287a. Vignette : focus360/gf03/GF03_thumb.jpg (à poser à la main dans Studio).
+- gf_topics.md : n°2 fait. Prochain : sous Alger (métro, tunnels).
