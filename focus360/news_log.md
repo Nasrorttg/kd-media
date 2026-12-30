@@ -56,3 +56,9 @@ Publishing: PUT '/videos?part=snippet,status' with status.publishAt right after 
 - Gemini a halluciné la fin du bloc A (EASA, « main-d'œuvre bon marché », « 3 % ») : coupé. TOUJOURS vérifier l'ASR de chaque bloc.
 - vidIQ uploadId d5ae8bd1-f0e9-4a87-ba56-9615fe540657, postId 885ffa1c… publié via vidIQ : 1o8WVHAjGSQ (publishAt 19:00 Paris).
 - gf_topics.md : n°1 fait. Prochain : tunnel de Jijel.
+
+## 30/12/2026 — DÉCISION : REPORTAGE (pas de très grosse actu ; actus ordinaires → news_backlog.md)
+- Chiffres 30/12 matin : GF01 rails Sahara 22 452 vues, EP47 7 415, EP48 v3 (uia7NG4dwUg, publique) 3 754, GF02 (1o8WVHAjGSQ) seulement 46 vues après 14 h → à surveiller (sujet aviation/France moins porteur ?).
+- Commentaires : 15 réponses courtes postées (Composio POST /comments), trolls et attaques politiques ignorés.
+## GF03 — Pourquoi l'Algérie perce les montagnes de Jijel pour une autoroute de 110 km ? — folder news52, kd-media/focus360/gf03
+- Sources : El Watan (août 2025), El Moudjahid (janv. et oct. 2025), Radio Algérie (janv. 2025), Horizons (fév. 2025, avril 2026, déc. 2026), El Massa (juin 2021, tunnel 1 850 m), Echorouk, APS (12/11/2026 68 %, 14/01/2026 30 km prévus), Sarih (quais Algérie 1-4), Dzair Tube (Bulk Prudence), AQS/El Watan (545 000 t), Radio Algérie (Sayoud, extension 26 Mt).
