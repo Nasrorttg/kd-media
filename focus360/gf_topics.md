@@ -11,7 +11,7 @@ Règle : même type de sujets, mais NOTRE scénario, nos sources, nos visuels, a
 
 Ordre proposé (vérifier les faits avec 3+ sources avant) :
 1. [FAIT 29/12 GF02] Pourquoi une compagnie française fait réparer ses avions en Algérie ? (angle France très fort)
-2. Pourquoi l'Algérie perce un tunnel géant dans les montagnes de Jijel ? (pénétrante Jijel - El Eulma)
+2. [FAIT 30/12 GF03] Pourquoi l'Algérie perce un tunnel géant dans les montagnes de Jijel ? (pénétrante Jijel - El Eulma)
 3. Que construit l'Algérie sous Alger ? (métro, tunnels, trémies)
 4. Pourquoi l'Algérie construit un aéroport à 1 000 km d'Alger ? (Béni Abbès / Sud-Ouest)
 5. Pourquoi l'Algérie construit un port géant à Annaba ? (phosphate, 23 Mt, quai 1 600 m)
