@@ -74,3 +74,4 @@ Publishing: PUT '/videos?part=snippet,status' with status.publishAt right after 
 - Backlog : actus du 30/12 utilisées (Tosyali, diaspora, Air Algérie, Barcelone, Sahel). Restent : Boulos, commerce Chine/Malaisie, sable 300 Ma, JO 2028.
 - Prochain reportage : sous Alger (métro, tunnels).
 - 31/12 13:37 Tony : publier RC01 à 19:00 (pas 18:00) → draft déplacé (rev 4ffcae80) et publié via vidIQ. Règle Tony : toutes les vidéos font AU MOINS 12 minutes désormais (ajoutée en tête de regles_script_montage.md et au prompt quotidien).
+- RC01 publié via vidIQ : rCTDTMPOtVM, publishAt 31/12 19:00 Alger (à confirmer dans Studio).
