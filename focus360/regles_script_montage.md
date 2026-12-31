@@ -1,3 +1,11 @@
+# CLIPS VIDÉO (TONY 31/12)
+- Mélanger photos ET courts extraits vidéo dans les reportages et les actus (pas seulement le président : ministres, responsables, chantiers, inaugurations).
+- UNIQUEMENT des chaînes officielles : Présidence, APS, EPTV / Canal Algérie / AL24 News, ministères, entreprises publiques (Sonatrach, Air Algérie, ports...). Jamais France 24, BFM, Al Jazeera, Echorouk TV ou autre chaîne privée/étrangère.
+- S'il y a le moindre risque (musique dans l'extrait, logo d'une chaîne privée, doute sur la source, extrait long), NE PAS l'utiliser : rester sur les photos.
+- Extraits de 5 à 20 s, au total 10 à 15 % max de la vidéo, toujours entourés de notre narration.
+- Son original gardé, musique coupée pendant l'extrait, sous-titres français traduits par nous (vérifier la transcription avec faster-whisper), crédit à l'écran « Images : Présidence / EPTV ».
+- Méthode : vidiq_video_upload avec le lien YouTube (import en arrière-plan, vidiq_job_poll) → curl du videoUrl (storage.googleapis.com est joignable) → ffmpeg pour couper.
+
 # RÈGLE DE DURÉE (TONY 31/12, PRIORITAIRE)
 - Toute vidéo principale (reportage, actu, récap) dure AU MINIMUM 12 minutes. Viser 12 à 15 min, soit environ 1 900 à 2 300 mots de script, en 6 à 7 requêtes TTS de 300 à 400 mots.
 - Avant le TTS, compter les mots : si moins de 1 900, ajouter du contenu sourcé (contexte, chiffres, témoignages, cartes), jamais du remplissage.
