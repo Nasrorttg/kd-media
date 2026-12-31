@@ -1,3 +1,21 @@
+# OBJECTIF AUDIENCE (TONY 31/12, PRIORITAIRE) : 50 à 80 % des vues hors d'Algérie (France d'abord, puis Canada, Belgique, Suisse)
+Point de départ 28 j : Algérie 47,7 %, France 32,2 %, Canada 1,6 %. Chaque vidéo doit être pensée pour un spectateur qui vit en France.
+SCRIPT
+- Écrire pour quelqu'un en France : français de France, pas de sigles algériens non expliqués (APN, wilaya, ANP... expliqués en 3 mots la 1re fois).
+- Montants : toujours donner l'équivalent en euros à côté des dinars ou des dollars (ex. « 310 milliards de dinars, environ 2 milliards d'euros »), vérifier le taux du jour.
+- Comparaisons françaises : distances (« comme Paris-Lyon »), ouvrages (« plus long que le viaduc de Millau »), prix (« le prix d'un billet Paris-Alger »), uniquement si le chiffre est exact.
+- Un passage « et pour vous, en France ? » dans chaque vidéo quand c'est vrai : vols, visas, consulats, transferts d'argent, retraites, investir au pays, vacances d'été.
+- Hook : partir d'une situation que vit un Algérien de France (« Vous prenez l'avion Paris-Alger cet été… ») quand le sujet s'y prête.
+SEO
+- Titres : mots que cherche un public français (« Algérie », « France », « diaspora », « Algériens de France », noms de villes connues), question + chiffre, moins de 70 caractères visibles.
+- Description : 1re phrase avec les mots-clés France/Algérie ; une ligne « Pour la diaspora : … » ; chapitres ; sources.
+- Tags : diaspora algérienne, Algériens de France, Algérie France, Algériens du Canada, Montréal, + sujet.
+- Catégorie 25, langue de la vidéo et de l'audio : français (defaultLanguage fr, defaultAudioLanguage fr-FR via Composio PUT /videos snippet après l'upload, si le quota le permet).
+SUJETS
+- Monter la part des sujets qui touchent la France : relations France-Algérie (sur la ligne officielle), Air Algérie / vols France, consulats, binationaux, entreprises françaises en Algérie, Algériens célèbres en France, été au pays.
+- Garder les grands projets (GF01 a marché) mais toujours avec l'angle « ce que ça change pour la diaspora ».
+- Suivre chaque semaine la part France dans Studio (vidiq_channel_analytics dimension country) et la noter dans news_log.md.
+
 # CIBLER LA DIASPORA FRANCE / CANADA (TONY 31/12 ; audience 28 j : Algérie 47,7 %, France 32,2 %, Canada 1,6 %, 89 % hommes)
 - Dans chaque vidéo, au moins un passage « ce que ça change pour les Algériens de France / du Canada » quand c'est vrai (vols, visas, consulats, banques, prix, douane, retraites, double nationalité).
 - Dans chaque récap : une rubrique « Diaspora » (Air Algérie Paris/Marseille/Lyon/Montréal, consulats, démarches à distance, accords France-Algérie, Québec).
