@@ -70,3 +70,6 @@ Publishing: PUT '/videos?part=snippet,status' with status.publishAt right after 
 - Pourquoi : les vidéos actu font mieux que les derniers reportages (EP47 9 020, EP48 5 109 vues contre GF02 269 et GF03 94 au 31/12 matin ; GF01 reste en tête avec 24 865). Récap de fin d'année avec les actus du backlog.
 - Commentaires : 6 réponses courtes, trolls/insultes et attaques politiques ignorés (kizion7809, QuantiqueQ, kriblackpearl1279).
 ## RC01 — récap 28-31/12 — folder news53, kd-media/focus360/rc01
+- RC01 « 51e économie mondiale, 30 milliards récupérés : ce qu'il fallait retenir en Algérie » (5:54, blocs A-F) : uploadId 1772557f-f95e-420b-9a9a-fd8ae7af75d7, postId 95f70abb-d806-4e64-a6d2-ec7b761aa697 rev 80ed78a5, publishAt 31/12 18:00, en attente OK Tony. Commit f536c65. Vignette rc01/RC01_thumb.jpg.
+- Backlog : actus du 30/12 utilisées (Tosyali, diaspora, Air Algérie, Barcelone, Sahel). Restent : Boulos, commerce Chine/Malaisie, sable 300 Ma, JO 2028.
+- Prochain reportage : sous Alger (métro, tunnels).
