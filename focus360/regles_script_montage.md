@@ -1,3 +1,8 @@
+# RÈGLE DE DURÉE (TONY 31/12, PRIORITAIRE)
+- Toute vidéo principale (reportage, actu, récap) dure AU MINIMUM 12 minutes. Viser 12 à 15 min, soit environ 1 900 à 2 300 mots de script, en 6 à 7 requêtes TTS de 300 à 400 mots.
+- Avant le TTS, compter les mots : si moins de 1 900, ajouter du contenu sourcé (contexte, chiffres, témoignages, cartes), jamais du remplissage.
+- Après le montage, vérifier la durée avec ffprobe : si moins de 12:00, ne pas publier, compléter le script.
+
 # Focus 360 : règles script + montage (Tony, 29/12/2026) — À LIRE AVANT CHAQUE VIDÉO
 
 Constat de Tony : les vues ont augmenté depuis qu'on soigne le script. Priorité : script, puis sujets (suivre la chaîne ملفات وأسرار, voir gf_topics.md), puis montage.

@@ -73,3 +73,4 @@ Publishing: PUT '/videos?part=snippet,status' with status.publishAt right after 
 - RC01 « 51e économie mondiale, 30 milliards récupérés : ce qu'il fallait retenir en Algérie » (5:54, blocs A-F) : uploadId 1772557f-f95e-420b-9a9a-fd8ae7af75d7, postId 95f70abb-d806-4e64-a6d2-ec7b761aa697 rev 80ed78a5, publishAt 31/12 18:00, en attente OK Tony. Commit f536c65. Vignette rc01/RC01_thumb.jpg.
 - Backlog : actus du 30/12 utilisées (Tosyali, diaspora, Air Algérie, Barcelone, Sahel). Restent : Boulos, commerce Chine/Malaisie, sable 300 Ma, JO 2028.
 - Prochain reportage : sous Alger (métro, tunnels).
+- 31/12 13:37 Tony : publier RC01 à 19:00 (pas 18:00) → draft déplacé (rev 4ffcae80) et publié via vidIQ. Règle Tony : toutes les vidéos font AU MOINS 12 minutes désormais (ajoutée en tête de regles_script_montage.md et au prompt quotidien).
