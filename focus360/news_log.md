@@ -65,3 +65,8 @@ Publishing: PUT '/videos?part=snippet,status' with status.publishAt right after 
 - GF03 (6:50, blocs A-F) : uploadId 04021c69-9453-4611-a299-f98531242a71, postId cdc44f21-04d0-43c7-9500-085023aa9737 rev 5d4d7ffd, publishAt 30/12 18:00 Alger, en attente OK Tony. Commit bfa287a. Vignette : focus360/gf03/GF03_thumb.jpg (à poser à la main dans Studio).
 - gf_topics.md : n°2 fait. Prochain : sous Alger (métro, tunnels).
 - GF03 publié via vidIQ : _AhW-rE4Kpo (publishAt 30/12 18:00 Alger, à confirmer dans Studio). Quota API YouTube épuisé le 30/12 après les réponses aux commentaires.
+
+## 31/12/2026 — DÉCISION : RÉCAP (backlog ouvert le 30/12 + fin d'année ; pas de très grosse actu)
+- Pourquoi : les vidéos actu font mieux que les derniers reportages (EP47 9 020, EP48 5 109 vues contre GF02 269 et GF03 94 au 31/12 matin ; GF01 reste en tête avec 24 865). Récap de fin d'année avec les actus du backlog.
+- Commentaires : 6 réponses courtes, trolls/insultes et attaques politiques ignorés (kizion7809, QuantiqueQ, kriblackpearl1279).
+## RC01 — récap 28-31/12 — folder news53, kd-media/focus360/rc01
