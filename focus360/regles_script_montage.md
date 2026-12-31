@@ -1,3 +1,10 @@
+# CIBLER LA DIASPORA FRANCE / CANADA (TONY 31/12 ; audience 28 j : Algérie 47,7 %, France 32,2 %, Canada 1,6 %, 89 % hommes)
+- Dans chaque vidéo, au moins un passage « ce que ça change pour les Algériens de France / du Canada » quand c'est vrai (vols, visas, consulats, banques, prix, douane, retraites, double nationalité).
+- Dans chaque récap : une rubrique « Diaspora » (Air Algérie Paris/Marseille/Lyon/Montréal, consulats, démarches à distance, accords France-Algérie, Québec).
+- Titres : citer la France ou la diaspora seulement si le sujet la concerne vraiment (pas d'appât).
+- Description : une phrase pour la diaspora + tags « diaspora algérienne », « Algériens de France », « Algériens du Canada », « Algérie France », « Montréal » quand c'est pertinent. Langue de la vidéo = français.
+- Horaire : 18:00-19:00 Alger = même heure à Paris, 12:00-13:00 à Montréal : garder.
+
 # CLIPS VIDÉO (TONY 31/12)
 - Mélanger photos ET courts extraits vidéo dans les reportages et les actus (pas seulement le président : ministres, responsables, chantiers, inaugurations).
 - UNIQUEMENT des chaînes officielles : Présidence, APS, EPTV / Canal Algérie / AL24 News, ministères, entreprises publiques (Sonatrach, Air Algérie, ports...). Jamais France 24, BFM, Al Jazeera, Echorouk TV ou autre chaîne privée/étrangère.
