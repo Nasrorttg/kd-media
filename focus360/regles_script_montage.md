@@ -11,9 +11,9 @@ SEO
 - Description : 1re phrase avec les mots-clés France/Algérie ; une ligne « Pour la diaspora : … » ; chapitres ; sources.
 - Tags : diaspora algérienne, Algériens de France, Algérie France, Algériens du Canada, Montréal, + sujet.
 - Catégorie 25, langue de la vidéo et de l'audio : français (defaultLanguage fr, defaultAudioLanguage fr-FR via Composio PUT /videos snippet après l'upload, si le quota le permet).
-SUJETS
-- Monter la part des sujets qui touchent la France : relations France-Algérie (sur la ligne officielle), Air Algérie / vols France, consulats, binationaux, entreprises françaises en Algérie, Algériens célèbres en France, été au pays.
-- Garder les grands projets (GF01 a marché) mais toujours avec l'angle « ce que ça change pour la diaspora ».
+SUJETS (précision Tony 31/12)
+- NE PAS changer les sujets : on garde exactement la même ligne (grands projets, actu du pays, récaps). La diaspora veut tout savoir sur ce qui se passe au pays, nos sujets l'intéressent déjà.
+- On change seulement la façon de cibler : SEO (titre, description, tags, langue), formulation pour un spectateur en France, équivalents en euros, et l'angle diaspora quand il existe vraiment.
 - Suivre chaque semaine la part France dans Studio (vidiq_channel_analytics dimension country) et la noter dans news_log.md.
 
 # CIBLER LA DIASPORA FRANCE / CANADA (TONY 31/12 ; audience 28 j : Algérie 47,7 %, France 32,2 %, Canada 1,6 %, 89 % hommes)
