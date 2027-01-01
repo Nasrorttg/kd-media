@@ -81,3 +81,4 @@ Publishing: PUT '/videos?part=snippet,status' with status.publishAt right after 
 - Sujet : le rail Laghouat - Tamanrasset (gf_topics n° 11), relancé par l'article TSA du 01/01 et le discours du 28/12 ; suite naturelle de GF01 (rails Sahara, notre meilleure vidéo).
 - Commentaires : 9 réponses courtes ; ignorés : DJAMEL-r5y (insulte), mustaphamestari6022 (provocation), ناني94250 (moquerie).
 ## GF04 — rail Alger - Tamanrasset — folder news54, kd-media/focus360/gf04 ; cible ≥ 12 min
+- Clips : recherche YouTube faite, aucune chaîne officielle (seulement Ennahar, Echorouk, El Watania, chaînes perso) → pas d'extrait vidéo, photos seulement.
