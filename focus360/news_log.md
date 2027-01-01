@@ -82,3 +82,6 @@ Publishing: PUT '/videos?part=snippet,status' with status.publishAt right after 
 - Commentaires : 9 réponses courtes ; ignorés : DJAMEL-r5y (insulte), mustaphamestari6022 (provocation), ناني94250 (moquerie).
 ## GF04 — rail Alger - Tamanrasset — folder news54, kd-media/focus360/gf04 ; cible ≥ 12 min
 - Clips : recherche YouTube faite, aucune chaîne officielle (seulement Ennahar, Echorouk, El Watania, chaînes perso) → pas d'extrait vidéo, photos seulement.
+- GF04 « Pourquoi l'Algérie construit 2 000 km de rail jusqu'à Tamanrasset ? » : 12:09 (7 blocs, 2 232 mots, pauses de 0,38 s en fin de phrase), commit c1afc9a, uploadId a7ec4396-6256-4aab-b33e-ce86af3baa2e, postId f7b83535-58ab-407e-b485-ab1581a3fb24 rev ed554abc, publishAt 01/01 18:00, en attente OK Tony. Vignette gf04/GF04_thumb.jpg.
+- Bug corrigé : clean.py coupait le début d'un bloc si un mot commençant par « pos » (« posent ») était dans les 20 premiers mots (héritage d'un ancien préfixe TTS). Logique retirée (pipeline/clean.py mis à jour).
+- gf_topics : n° 11 (rail Laghouat - Tamanrasset) fait. Prochain : sous Alger (métro, tunnels) ou récap 03/01.

@@ -20,5 +20,5 @@ Ordre proposé (vérifier les faits avec 3+ sources avant) :
 8. Alger 2030 : les mégaprojets qui vont changer la capitale
 9. Constantine / Oran : la métamorphose
 10. Hyundai, Fiat : l'Algérie peut-elle redevenir un pays de l'automobile ?
-11. Dorsale ferroviaire Laghouat - Tamanrasset 1 575 km
+11. [FAIT 01/01 GF04] Dorsale ferroviaire Laghouat - Tamanrasset 1 575 km
 12. Commande record de 56 avions d'Air Algérie
