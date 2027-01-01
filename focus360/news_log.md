@@ -75,3 +75,9 @@ Publishing: PUT '/videos?part=snippet,status' with status.publishAt right after 
 - Prochain reportage : sous Alger (métro, tunnels).
 - 31/12 13:37 Tony : publier RC01 à 19:00 (pas 18:00) → draft déplacé (rev 4ffcae80) et publié via vidIQ. Règle Tony : toutes les vidéos font AU MOINS 12 minutes désormais (ajoutée en tête de regles_script_montage.md et au prompt quotidien).
 - RC01 publié via vidIQ : rCTDTMPOtVM, publishAt 31/12 19:00 Alger (à confirmer dans Studio).
+
+## 01/01/2027 — DÉCISION : REPORTAGE (pas de très grosse actu ; récap fait hier)
+- Chiffres 01/01 matin : RC01 (récap) 8 576 vues en une nuit, GF03 1 382 (décollé), GF02 372, GF01 27 523. Le format récap marche : prochain récap le 03/01 ou 04/01.
+- Sujet : le rail Laghouat - Tamanrasset (gf_topics n° 11), relancé par l'article TSA du 01/01 et le discours du 28/12 ; suite naturelle de GF01 (rails Sahara, notre meilleure vidéo).
+- Commentaires : 9 réponses courtes ; ignorés : DJAMEL-r5y (insulte), mustaphamestari6022 (provocation), ناني94250 (moquerie).
+## GF04 — rail Alger - Tamanrasset — folder news54, kd-media/focus360/gf04 ; cible ≥ 12 min
