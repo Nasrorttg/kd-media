@@ -85,3 +85,4 @@ Publishing: PUT '/videos?part=snippet,status' with status.publishAt right after 
 - GF04 « Pourquoi l'Algérie construit 2 000 km de rail jusqu'à Tamanrasset ? » : 12:09 (7 blocs, 2 232 mots, pauses de 0,38 s en fin de phrase), commit c1afc9a, uploadId a7ec4396-6256-4aab-b33e-ce86af3baa2e, postId f7b83535-58ab-407e-b485-ab1581a3fb24 rev ed554abc, publishAt 01/01 18:00, en attente OK Tony. Vignette gf04/GF04_thumb.jpg.
 - Bug corrigé : clean.py coupait le début d'un bloc si un mot commençant par « pos » (« posent ») était dans les 20 premiers mots (héritage d'un ancien préfixe TTS). Logique retirée (pipeline/clean.py mis à jour).
 - gf_topics : n° 11 (rail Laghouat - Tamanrasset) fait. Prochain : sous Alger (métro, tunnels) ou récap 03/01.
+- GF04 publié via vidIQ (Tony : « 7 ») : YpUyR-PT6yw, publishAt 01/01 19:00 Alger. Tony a choisi 19:00 deux jours de suite.
