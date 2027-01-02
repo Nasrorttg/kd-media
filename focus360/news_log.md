@@ -92,3 +92,4 @@ Publishing: PUT '/videos?part=snippet,status' with status.publishAt right after 
 - Chiffres 02/01 : RC01 15 228, GF01 30 665, GF03 2 337, GF04 403.
 - Commentaires : 3 réponses (RyGh-cv4wx musique trop forte → musique baissée à 0,045 ; mostefaHelhal ; abdelkaderbelhadj1886). Ignorés : kontact-xo8yw, durvertité, Prométhée2980.
 - RC02 : dossier news55, 8 blocs (2 180 mots), pauses 0,38 s, fin d'écran +6 s ; ~12:11. partA refaite (TTS lisait « 2024 » au lieu de 2027 → phrase sans année).
+- RC02 « Passeport, CCR, 20 000 DA : ce qui change pour les Algériens de l'étranger en 2027 » : 12:11, 83,7 Mo (crf 26), musique 0,045, commit cdc9f8e, uploadId 78a695fd-2ac6-4ee6-98b1-3fcdbefac75a, postId cdfdad3e-cb0e-44fa-8211-2205910c9b7a rev c9fab7fc, publishAt 02/01 19:00 proposé, en attente OK Tony. Vignette rc02/RC02_thumb.jpg.
