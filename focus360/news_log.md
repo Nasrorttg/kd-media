@@ -86,3 +86,9 @@ Publishing: PUT '/videos?part=snippet,status' with status.publishAt right after 
 - Bug corrigé : clean.py coupait le début d'un bloc si un mot commençant par « pos » (« posent ») était dans les 20 premiers mots (héritage d'un ancien préfixe TTS). Logique retirée (pipeline/clean.py mis à jour).
 - gf_topics : n° 11 (rail Laghouat - Tamanrasset) fait. Prochain : sous Alger (métro, tunnels) ou récap 03/01.
 - GF04 publié via vidIQ (Tony : « 7 ») : YpUyR-PT6yw, publishAt 01/01 19:00 Alger. Tony a choisi 19:00 deux jours de suite.
+
+## 02/01/2027 — DÉCISION : RÉCAP (RC02)
+- Pourquoi : RC01 (récap) = 15 228 vues, meilleur format récent ; beaucoup d'actu diaspora (LF 2027 en vigueur : passeport, CCR, matériel pro, apostille) + Sahel + Banque d'Algérie + Jardim. Frappes USA/Israël sur l'Iran (nuit du 1er au 2) traitées en segment attribué (Reuters, médias US), angle pétrole ; sort de Khamenei non confirmé, dit comme tel.
+- Chiffres 02/01 : RC01 15 228, GF01 30 665, GF03 2 337, GF04 403.
+- Commentaires : 3 réponses (RyGh-cv4wx musique trop forte → musique baissée à 0,045 ; mostefaHelhal ; abdelkaderbelhadj1886). Ignorés : kontact-xo8yw, durvertité, Prométhée2980.
+- RC02 : dossier news55, 8 blocs (2 180 mots), pauses 0,38 s, fin d'écran +6 s ; ~12:11. partA refaite (TTS lisait « 2024 » au lieu de 2027 → phrase sans année).
